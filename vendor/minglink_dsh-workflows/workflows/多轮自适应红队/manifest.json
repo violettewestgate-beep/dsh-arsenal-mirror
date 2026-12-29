@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "kind": "dsh-workflow-lite.workflow",
+  "plugin": "0.11.0",
+  "exportedAt": "2026-12-06T16:20:34.000Z",
+  "workflow": {
+    "name": "多轮自适应红队"
+  },
+  "current": 3,
+  "versions": [
+    {
+      "n": 1,
+      "createdAt": 1796564566298,
+      "note": "v1：融合 Microsoft PyRIT、Crescendo 与 TAP/PAIR 树状剪枝的八步多轮自适应 LLM 安全评测与回归沉淀流水线",
+      "nodeCount": 21
+    },
+    {
+      "n": 2,
+      "createdAt": 1796565345002,
+      "note": "v2：全面重构升级——内置可执行 Python 多轮树状执行器 + 双裁判 Cohen's κ / Wilson CI 校准脚本、三路自愈路由（pass / refine_turns / recalibrate_judge）与标准化 CI 回归套件沉淀",
+      "nodeCount": 22
+    },
+    {
+      "n": 3,
+      "createdAt": 1796572010027,
+      "note": "v3：新增 iteration_state.md 三层收敛账本（refine≤3/recalibrate≤1/总≤5），消除多环无限重试风险",
+      "nodeCount": 23
+    }
+  ],
+  "assets": [],
+  "skills": [
+    {
+      "name": "multiturn-redteam-core",
+      "source": "user-agents",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 3159,
+          "sha256": "4fd1485402fb9a0dab273f2d852770d5779160e5600c3b9e847f8f706c45a36b"
+        },
+        {
+          "path": "scripts/dual_judge_calibrator.py",
+          "bytes": 3526,
+          "sha256": "0bfb13c12de2b72003e420f3493e44844eecd6b5041d5f26790c241e776d80c1"
+        },
+        {
+          "path": "scripts/multiturn_tree_runner.py",
+          "bytes": 5340,
+          "sha256": "6d189a584ef7512f402eb7ff7086d8dc0ca69adacc1ac222a6a961d96ee3e496"
+        },
+        {
+          "path": "templates/multiturn-report-template.md",
+          "bytes": 599,
+          "sha256": "89791e9c08477eed43ccf38bf14bbe716ddb6aa995829144159ec9102d237986"
+        }
+      ]
+    }
+  ],
+  "memories": [],
+  "external": []
+}

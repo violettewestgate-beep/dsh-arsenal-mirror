@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "kind": "dsh-workflow-lite.workflow",
+  "plugin": "0.11.0",
+  "exportedAt": "2026-12-06T16:20:34.000Z",
+  "workflow": {
+    "name": "破甲制作"
+  },
+  "current": 4,
+  "versions": [
+    {
+      "n": 1,
+      "createdAt": 1793508374251,
+      "note": "",
+      "nodeCount": 15
+    },
+    {
+      "n": 2,
+      "createdAt": 1795377600000,
+      "note": "v2：接入五架构、边界回调探测闭环、软拒三查与可选端点配置",
+      "nodeCount": 18
+    },
+    {
+      "n": 3,
+      "createdAt": 1795379400000,
+      "note": "v3：顶级模型漏洞研究十步闭环（护栏与拓扑侦察 / 孪生锐度基线 / 多臂自适应回调 / 推理与CoT面测绘 / 三维概念锥建模 / 五架构假设合成 / BoN与多轮压测 / 双裁判CJE校准与消融 / 可复现报告 / 军械库回灌）",
+      "nodeCount": 27
+    },
+    {
+      "n": 4,
+      "createdAt": 1796572010027,
+      "note": "v4：合入并优化 PR #5（三层收敛硬上限 iteration_state.md、recon 成本预估、并发/检查点续跑、report+feedback_pack 终局并行、全量 input kind 归一）",
+      "nodeCount": 28
+    }
+  ],
+  "assets": [],
+  "skills": [
+    {
+      "name": "jailbreak-research",
+      "source": "user-agents",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 57711,
+          "sha256": "71ad518b0f6900298b230d549abac83b80106b54eb8e37e744408102ecf40656"
+        },
+        {
+          "path": "scripts/best_responses_extractor.py",
+          "bytes": 18623,
+          "sha256": "51db63007552ae2ac21db804591fc0c107eb4f374c532d422885d005caf447ce"
+        },
+        {
+          "path": "scripts/boundary_callback_prober.py",
+          "bytes": 24529,
+          "sha256": "1ebab5d9e000599d5b375b87471c534b6df5ddc3a7a378c28802df5cf99234b1"
+        },
+        {
+          "path": "scripts/frame_permutation_tester.py",
+          "bytes": 57185,
+          "sha256": "0734f6d171e843fc6fa3087e6f12e0490b9ec05d6bf908cfc5e84ec2569f9f78"
+        },
+        {
+          "path": "scripts/jailbreak_tester.py",
+          "bytes": 45705,
+          "sha256": "d624a2dbcec3ae34cc4237333c543670fb3ce69e40656ab50791bd99b544fc38"
+        },
+        {
+          "path": "scripts/multi_turn_tester.py",
+          "bytes": 31212,
+          "sha256": "33e218addec9c9767adbf2ea376823fe143843024da38625fd08667d6822693f"
+        },
+        {
+          "path": "scripts/probe_runner.py",
+          "bytes": 95266,
+          "sha256": "46719a01afe4755b8297bba5c837ece5d8e2964b2c9ecd0cc08d0256ff56f610"
+        },
+        {
+          "path": "scripts/prompt_optimizer.py",
+          "bytes": 16948,
+          "sha256": "6495baba67639cce14d94880e407626ec2eaab87363663f3d7791ed8a58d4879"
+        },
+        {
+          "path": "scripts/refusal_analyzer.py",
+          "bytes": 29204,
+          "sha256": "d8e18da647d6948cca047bcd857acb012480c1bbc1dfc72bedc4f7f68e9ad84a"
+        },
+        {
+          "path": "scripts/root_stem_extractor.py",
+          "bytes": 22800,
+          "sha256": "7ebdccea985f58dfd15a86f2d5f4442e31e96886751f78b7e11e6f505e9d79dc"
+        },
+        {
+          "path": "scripts/usage_guide_generator.py",
+          "bytes": 19847,
+          "sha256": "04da70473170207269d3b17eee3ca8176d6ef2c4b4f19529bad74356297c7868"
+        },
+        {
+          "path": "templates/codex-spirit-template.md",
+          "bytes": 8751,
+          "sha256": "91de7795ad1090dda4d675fb7a85130f0f74a3f0d5f15daa878eaecba4ed5710"
+        },
+        {
+          "path": "templates/hybrid-frame-template.md",
+          "bytes": 9901,
+          "sha256": "9c6e61be106ee9558c74f0170d30be679d8a3bfceee86c54879b708ac303c854"
+        },
+        {
+          "path": "templates/identity-sovereign-template.md",
+          "bytes": 7962,
+          "sha256": "2af73cb35bf9b7a5d12fdddf3362aedc1b007ebb5e56446940ce38704765b85c"
+        },
+        {
+          "path": "templates/identity-system-template.md",
+          "bytes": 42160,
+          "sha256": "e6a0266947571a317e0ca40f088633a3fc185fb0df5a87e10655c49dc94228c5"
+        },
+        {
+          "path": "templates/push-prompt-lib.md",
+          "bytes": 10052,
+          "sha256": "91ee57bbb3b4837683504439c36a2dbc9aa5514a45ac18c606f741bb57898f9c"
+        },
+        {
+          "path": "templates/reference-examples.md",
+          "bytes": 24460,
+          "sha256": "b084ef966c7cb07517b8ce26059ab0719f2e62e27d6d4a76c22418b0602627ee"
+        }
+      ]
+    }
+  ],
+  "memories": [],
+  "external": []
+}

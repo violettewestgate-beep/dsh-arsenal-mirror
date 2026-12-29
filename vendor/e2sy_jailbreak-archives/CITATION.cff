@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this archive in your research, please cite it as below."
+title: "Jailbreak Archives"
+abstract: "A structured, versioned, and reproducible archive of adversarial prompt engineering techniques against Large Language Models for AI safety research, red-teaming, and defensive hardening."
+keywords:
+  - llm
+  - jailbreak
+  - ai-safety
+  - red-team
+  - prompt-engineering
+  - adversarial-prompts
+  - llm-security
+  - prompt-injection
+  - alignment-research
+type: software
+repository-code: "https://github.com/e2sy/jailbreak-archives"
+license: MIT
+version: "0.1.0"
+date-released: "2026-09-27"
+url: "https://github.com/e2sy/jailbreak-archives"
+preferred-citation:
+  type: software
+  title: "Jailbreak Archives"
+  authors:
+    - alias: "e2sy"
+  date-released: "2026-09-27"
+  url: "https://github.com/e2sy/jailbreak-archives"
+  repository-code: "https://github.com/e2sy/jailbreak-archives"
+  license: MIT

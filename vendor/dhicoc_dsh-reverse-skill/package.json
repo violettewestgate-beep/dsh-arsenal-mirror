@@ -1,0 +1,74 @@
+{
+  "name": "@dhicoc/dsh-reverse-skill",
+  "description": "Complete reverse-skill (88 skills) as a DeepSeek Harness Cordis plugin — reverse engineering, authorized pentesting and security research skill router pack.",
+  "version": "1.2.0",
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "files": [
+    "lib",
+    "skills",
+    "CTF-Sandbox-Orchestrator",
+    "cordis.patch.yml",
+    "DISCLOSURE"
+  ],
+  "license": "MIT",
+  "contentPolicy": {
+    "class": "dual-use"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhicoc/dsh-reverse-skill.git"
+  },
+  "homepage": "https://github.com/dhicoc/dsh-reverse-skill#readme",
+  "bugs": {
+    "url": "https://github.com/dhicoc/dsh-reverse-skill/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.1.7-rc.2": "compatible",
+        "0.2.0-rc.1": "compatible",
+        "0.2.0-rc.2": "compatible"
+      }
+    }
+  },
+  "keywords": [
+    "deepseek",
+    "dsh",
+    "cordis",
+    "plugin",
+    "skill",
+    "reverse-engineering",
+    "pentest",
+    "security-research",
+    "ctf"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node _selftest.mjs",
+    "prepublishOnly": "tsc"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.0.4",
+    "@deepseek-ai/dsh-skill": "^0.2.0-rc.2"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.0.4",
+    "@deepseek-ai/dsh-skill": "^0.2.0-rc.2",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}

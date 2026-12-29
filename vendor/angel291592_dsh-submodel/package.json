@@ -1,0 +1,87 @@
+{
+  "name": "dsh-submodel",
+  "version": "1.5.0",
+  "description": "Multi-model routing for DSH subagents: send routine work to cost-effective models, keep expert models for judgment, and configure failover to a backup in the same group. 给 DSH 子代理自动选模型的多模型路由插件：日常任务交给性价比模型、关键判断留给专家模型，帮助降低高价模型用量；可配置失败后的备用模型接力。实际节省取决于用量、单价与分工。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "npm run test:node && npm run test:python",
+    "test:node": "node tests/unit/flash-routing-fixture.mjs ./lib && node tests/unit/public-profile-smoke.mjs",
+    "test:python": "python -m unittest discover -s tests/unit -v"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/angel291592/dsh-submodel.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-plugin-manager"]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": ">=3.18.4 <4.0.0"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "files": [
+    "lib",
+    "client.js",
+    "locale/*.json",
+    "docs/plugin-detail.md",
+    "cordis.patch.yml",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "subagent",
+    "delegation",
+    "policy",
+    "model-routing",
+    "multi-model",
+    "multi-provider",
+    "provider-failover",
+    "model-fallback",
+    "subscription-failover",
+    "rate-limit",
+    "task-routing",
+    "token-optimization",
+    "cost-optimization",
+    "routing",
+    "agent-teams",
+    "flash",
+    "cost-saving",
+    "cost-reduction",
+    "subagent-routing",
+    "省钱",
+    "省token",
+    "降本",
+    "子代理",
+    "模型路由",
+    "自动选模型",
+    "多模型",
+    "降级链",
+    "备用模型",
+    "失败切换"
+  ]
+}

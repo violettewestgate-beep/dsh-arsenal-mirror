@@ -1,0 +1,877 @@
+import os
+import sys
+import json
+import random
+import logging
+import pathlib
+import shutil
+import socket
+import subprocess
+import tempfile
+import itertools
+import asyncio
+import time
+
+import yaml
+import pytest
+from th1.tls.parser import parse_pcap
+from th1.tls.signature import TLSClientHelloSignature
+from th1.http2.parser import parse_nghttpd_log
+from th1.http2.signature import HTTP2Signature
+import dpkt
+
+
+@pytest.fixture
+def browser_signatures():
+    docs = {}
+    for path in pathlib.Path("signatures").glob("**/*.yaml"):
+        with open(path, "r") as f:
+            # Parse signatures.yaml database.
+            for doc in yaml.safe_load_all(f.read()):
+                if not doc:
+                    continue
+                browser = doc["browser"]
+                key = f'{browser["name"]}_{browser["version"]}_{browser["os"]}'
+                docs[key] = doc
+                if browser.get("target"):
+                    docs[browser["target"]] = doc
+    return docs
+
+
+"""
+Test that the network signature of curl-impersonate is identical to that of
+a real browser, by comparing with known signatures
+"""
+
+# When running curl use a specific range of local ports.
+# This ensures we will capture the correct traffic in tcpdump.
+LOCAL_PORTS = (50000, 50100)
+
+
+# https://docs.github.com/en/actions/learn-github-actions/variables
+logging.debug("$CI is: %s", os.getenv("CI"))
+TEST_URLS = [
+    "https://www.wikimedia.org",
+    "https://www.wikipedia.org",
+    "https://www.mozilla.org/en-US/",
+    "https://www.apache.org",
+    # "https://www.kernel.org",
+    "https://git-scm.com",
+]
+# TEST_URLS = [
+#     "https://tls.browserleaks.com/json",
+#     "https://httpbin.org/ip",
+# ]
+
+# List of binaries and their expected signatures
+CURL_BINARIES_AND_SIGNATURES = yaml.safe_load(open("./targets.yaml"))
+HTTP3_CLIENTS = []
+for path in pathlib.Path("signatures").glob("**/*.yaml"):
+    for doc in yaml.safe_load_all(path.read_text()):
+        if not doc or not doc.get("signature", {}).get("http3"):
+            continue
+        profile = doc["browser"].get("target")
+        if not profile:
+            continue
+        HTTP3_CLIENTS.extend(
+            [
+                pytest.param(
+                    f"curl_{profile}", None, None, profile, id=f"{profile}-wrapper"
+                ),
+                pytest.param(
+                    "minicurl",
+                    {},
+                    "libcurl-impersonate",
+                    profile,
+                    id=f"{profile}-libcurl",
+                ),
+            ]
+        )
+
+
+@pytest.fixture
+def socks5_udp_proxy(pytestconfig):
+    """Run a local SOCKS5 server with UDP ASSOCIATE support."""
+    socks5 = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", "socks5"
+    )
+    if not os.access(socks5, os.X_OK):
+        socks5 = shutil.which("socks5")
+    if not socks5:
+        pytest.skip("socks5 test server is not installed")
+
+    with socket.socket() as sock:
+        sock.bind(("127.0.0.1", 0))
+        port = sock.getsockname()[1]
+
+    with tempfile.TemporaryFile() as log:
+        proc = subprocess.Popen(
+            [socks5, "-a", f"127.0.0.1:{port}"],
+            stdout=subprocess.DEVNULL,
+            stderr=log,
+        )
+        deadline = time.monotonic() + 5
+        while time.monotonic() < deadline:
+            if proc.poll() is not None:
+                log.seek(0)
+                stderr = log.read().decode("utf-8", errors="replace")
+                raise RuntimeError(f"socks5 test server exited early: {stderr}")
+            try:
+                with socket.create_connection(("127.0.0.1", port), timeout=0.1):
+                    break
+            except OSError:
+                time.sleep(0.05)
+        else:
+            proc.terminate()
+            proc.wait(timeout=5)
+            raise RuntimeError("socks5 test server failed to start")
+
+        try:
+            yield f"127.0.0.1:{port}"
+        finally:
+            if proc.poll() is None:
+                proc.terminate()
+                proc.wait(timeout=5)
+
+
+@pytest.fixture
+def test_urls():
+    # Shuffle TEST_URLS randomly
+    return random.sample(TEST_URLS, k=len(TEST_URLS))
+
+
+@pytest.fixture
+def tcpdump(pytestconfig):
+    """Initialize a sniffer to capture curl's traffic."""
+    interface = pytestconfig.getoption("capture_interface")
+
+    logging.debug(f"Running tcpdump on interface {interface}")
+
+    p = subprocess.Popen(
+        [
+            "tcpdump",
+            "-n",
+            "-i",
+            interface,
+            "-s",
+            "0",
+            "-w",
+            "-",
+            "-U",  # Important, makes tcpdump unbuffered
+            (
+                f"(tcp src portrange {LOCAL_PORTS[0]}-{LOCAL_PORTS[1]}"
+                f" and tcp dst port 443) or"
+                f"(tcp dst portrange {LOCAL_PORTS[0]}-{LOCAL_PORTS[1]}"
+                f" and tcp src port 443)"
+            ),
+        ],
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+    )
+
+    yield p
+
+    p.terminate()
+    p.wait(timeout=10)
+
+
+async def _read_proc_output(proc, timeout: int = 5):
+    """Read an async process' output until timeout is reached"""
+    data = bytes()
+    loop = asyncio.get_running_loop()
+    start_time = loop.time()
+    passed = loop.time() - start_time
+    while passed < timeout:
+        try:
+            data += await asyncio.wait_for(
+                proc.stdout.readline(), timeout=timeout - passed
+            )
+        except asyncio.TimeoutError:
+            pass
+        passed = loop.time() - start_time
+    return data
+
+
+async def _wait_nghttpd(proc):
+    """Wait for nghttpd to start listening on its designated port"""
+    data = bytes()
+    while data is not None:
+        data = await proc.stdout.readline()
+        if not data:
+            # Process terminated
+            return False
+
+        line = data.decode("utf-8").rstrip()
+        if "listen 0.0.0.0:8443" in line:
+            return True
+
+    return False
+
+
+@pytest.fixture
+async def nghttpd():
+    """Initialize an HTTP/2 server.
+    The returned object is an asyncio.subprocess.Process object,
+    so async methods must be used with it.
+    """
+    logging.debug("Running nghttpd on :8443")
+
+    # Launch nghttpd and wait for it to start listening.
+
+    proc = await asyncio.create_subprocess_exec(
+        "nghttpd",
+        "-v",
+        "8443",
+        "ssl/server.key",
+        "ssl/server.crt",
+        stdout=asyncio.subprocess.PIPE,
+        stderr=asyncio.subprocess.PIPE,
+    )
+
+    try:
+        # Wait up to 3 seconds for nghttpd to start.
+        # Otherwise fail.
+        started = await asyncio.wait_for(_wait_nghttpd(proc), timeout=3)
+        if not started:
+            raise Exception("nghttpd failed to start")
+    except asyncio.TimeoutError:
+        raise Exception("nghttpd failed to start on time")
+
+    yield proc
+
+    proc.terminate()
+    await proc.wait()
+
+
+def _set_ld_preload(env_vars, lib):
+    if sys.platform.startswith("linux"):
+        env_vars["LD_PRELOAD"] = lib + ".so"
+    elif sys.platform.startswith("darwin"):
+        env_vars["DYLD_INSERT_LIBRARIES"] = lib + ".dylib"
+
+
+def _run_curl(curl_binary, env_vars, extra_args, urls, output="/dev/null"):
+    env = os.environ.copy()
+    if env_vars:
+        env.update(env_vars)
+
+    logging.debug(f"Launching '{curl_binary}' to {urls}")
+    if env_vars:
+        logging.debug(
+            "Environment variables: {}".format(
+                " ".join([f"{k}={v}" for k, v in env_vars.items()])
+            )
+        )
+
+    args = [
+        curl_binary,
+        "-o",
+        output,
+        "-o",
+        output,
+        "--local-port",
+        f"{LOCAL_PORTS[0]}-{LOCAL_PORTS[1]}",
+    ]
+    if extra_args:
+        args += extra_args
+    args.extend(urls)
+    logging.debug("runing curl with: %s", " ".join(args))
+
+    curl = subprocess.Popen(args, env=env)
+    return curl.wait(timeout=60)
+
+
+def _assert_partial_tls_signature(sig, expected, allow_tls_permutation):
+    """Compare supplied th1 fields with profile GREASE/resumption rules."""
+    actual = sig.to_dict()
+    ciphers = actual["ciphersuites"]
+    if "grease" in expected:
+        assert ("GREASE" in ciphers) == expected["grease"]
+    actual["ciphersuites"] = [value for value in ciphers if value != "GREASE"]
+    for key, value in expected.items():
+        if key not in ("partial", "grease", "extensions"):
+            assert actual[key] == value, f"TLS {key}: {actual[key]!r} != {value!r}"
+
+    # Match th1's treatment of resumption and ECH-dependent padding.
+    ignored = {"GREASE", "pre_shared_key"}
+    if any(ext["type"] == "encrypted_client_hello" for ext in actual["extensions"]):
+        ignored.add("padding")
+    actual_extensions = [ext for ext in actual["extensions"] if ext["type"] not in ignored]
+    expected_extensions = [ext for ext in expected["extensions"] if ext["type"] not in ignored]
+    actual_order = [ext["type"] for ext in actual_extensions]
+    expected_order = [ext["type"] for ext in expected_extensions]
+    if allow_tls_permutation:
+        assert sorted(actual_order) == sorted(expected_order)
+    else:
+        assert actual_order == expected_order
+    by_type = {ext["type"]: ext for ext in actual_extensions}
+    for extension in expected_extensions:
+        actual_extension = by_type[extension["type"]]
+        for field, value in extension.items():
+            observed = actual_extension[field]
+            if field == "supported_groups":
+                observed = [group for group in observed if group != "GREASE"]
+            assert observed == value, (
+                f"TLS {extension['type']}.{field}: {observed!r} != {value!r}"
+            )
+
+
+def test_tls_client_hello_smoke(pytestconfig, browser_signatures):
+    """Check one recent profile over loopback without a packet sniffer."""
+    profile = "chrome152"
+    binary = "curl-impersonate.exe" if sys.platform == "win32" else "curl-impersonate"
+    curl_binary = pathlib.Path(pytestconfig.getoption("install_dir")) / "bin" / binary
+    expected = browser_signatures[profile]["signature"]
+
+    with socket.socket() as server:
+        server.bind(("127.0.0.1", 0))
+        server.listen(1)
+        server.settimeout(10)
+        port = server.getsockname()[1]
+        # Keep a hostname in the URL so the ClientHello includes SNI.
+        args = [
+            str(curl_binary.resolve()),
+            "--disable",
+            "--impersonate", profile,
+            "--noproxy", "*",
+            "--resolve", f"fingerprint.test:{port}:127.0.0.1",
+            "--connect-timeout", "5",
+            "--max-time", "10",
+            f"https://fingerprint.test:{port}/",
+        ]
+        with subprocess.Popen(
+            args, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE
+        ) as curl:
+            try:
+                conn, _ = server.accept()
+                with conn:
+                    conn.settimeout(5)
+                    with conn.makefile("rb") as stream:
+                        header = stream.read(5)
+                        assert len(header) == 5, "Missing TLS record header"
+                        length = int.from_bytes(header[3:5], "big")
+                        body = stream.read(length)
+                        assert len(body) == length, "Incomplete TLS ClientHello"
+            finally:
+                if curl.poll() is None:
+                    curl.kill()
+                _, stderr = curl.communicate(timeout=5)
+                logging.debug("Loopback curl stderr: %s", stderr.decode(errors="replace"))
+
+    # The server intentionally closes after ClientHello; no TLS handshake or
+    # HTTP request completes, so curl's exit code isn't a success criterion.
+    sig = TLSClientHelloSignature.from_bytes(header + body)
+    _assert_partial_tls_signature(
+        sig,
+        expected["tls_client_hello"],
+        expected.get("options", {}).get("tls_permute_extensions", False),
+    )
+
+
+@pytest.mark.parametrize(
+    "curl_binary, env_vars, ld_preload, expected_signature",
+    CURL_BINARIES_AND_SIGNATURES,
+)
+def test_tls_client_hello(
+    pytestconfig,
+    tcpdump,
+    curl_binary,
+    env_vars,
+    ld_preload,
+    browser_signatures,
+    expected_signature,
+    test_urls,
+):
+    """
+    Check that curl's TLS signature is identical to that of a
+    real browser.
+
+    Launches curl while sniffing its TLS traffic with tcpdump. Then
+    extracts the Client Hello packet from the capture and compares its
+    signature with the expected one defined in the YAML database.
+    """
+    curl_binary = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", curl_binary
+    )
+    if ld_preload:
+        # Injecting libcurl-impersonate with LD_PRELOAD is supported on
+        # Linux only. On Mac there is DYLD_INSERT_LIBRARIES but it
+        # requires more work to be functional.
+        if not sys.platform.startswith("linux"):
+            pytest.skip()
+
+        _set_ld_preload(
+            env_vars,
+            os.path.join(pytestconfig.getoption("install_dir"), "lib", ld_preload),
+        )
+
+    test_urls = test_urls[0:2]
+    ret = _run_curl(curl_binary, env_vars=env_vars, extra_args=None, urls=test_urls)
+    assert ret == 0
+
+    try:
+        pcap, stderr = tcpdump.communicate(timeout=5)
+
+        # If tcpdump finished running before timeout, it's likely it failed
+        # with an error.
+        assert tcpdump.returncode == 0, (
+            f"tcpdump failed with error code {tcpdump.returncode}, " f"stderr: {stderr}"
+        )
+    except subprocess.TimeoutExpired:
+        tcpdump.kill()
+        pcap, stderr = tcpdump.communicate(timeout=3)
+
+    assert len(pcap) > 0
+    logging.debug(f"Captured pcap of length {len(pcap)} bytes")
+
+    try:
+        client_hellos = parse_pcap(pcap)
+    except dpkt.NeedData:
+        logging.error("DPKT does not support Chrome 124 yet.")
+        return
+
+    # A client hello message for each URL
+    assert len(client_hellos) == len(test_urls)
+
+    logging.debug(
+        f"Found {len(client_hellos)} Client Hello messages, "
+        f"comparing to signature '{expected_signature}'"
+    )
+
+    for client_hello in client_hellos:
+        # sig = TLSClientHelloSignature.from_bytes(client_hello)
+        sig = client_hello["signature"]
+        expected = browser_signatures[expected_signature]["signature"]["tls_client_hello"]
+
+        allow_tls_permutation = (
+            browser_signatures[expected_signature]["signature"]
+            .get("options", {})
+            .get("tls_permute_extensions", False)
+        )
+
+        if expected.get("partial"):
+            _assert_partial_tls_signature(sig, expected, allow_tls_permutation)
+        else:
+            expected_sig = TLSClientHelloSignature.from_dict(expected)
+            equals, reason = expected_sig.equals(sig, allow_tls_permutation)
+            assert equals, reason
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    "curl_binary, env_vars, ld_preload, expected_signature",
+    CURL_BINARIES_AND_SIGNATURES,
+)
+async def test_http2_headers(
+    pytestconfig,
+    nghttpd,
+    curl_binary,
+    env_vars,
+    ld_preload,
+    browser_signatures,
+    expected_signature,
+):
+    curl_binary = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", curl_binary
+    )
+    if ld_preload:
+        # Injecting libcurl-impersonate with LD_PRELOAD is supported on
+        # Linux only. On Mac there is DYLD_INSERT_LIBRARIES but it
+        # requires more work to be functional.
+        if not sys.platform.startswith("linux"):
+            pytest.skip()
+
+        _set_ld_preload(
+            env_vars,
+            os.path.join(pytestconfig.getoption("install_dir"), "lib", ld_preload),
+        )
+
+    ret = _run_curl(
+        curl_binary,
+        env_vars=env_vars,
+        extra_args=["-k"],
+        urls=["https://localhost:8443"],
+    )
+    assert ret == 0
+
+    output = await _read_proc_output(nghttpd, timeout=2)
+
+    assert len(output) > 0
+    sig = parse_nghttpd_log(output)
+
+    logging.debug(f"Received {len(sig.frames)} HTTP/2 frames")
+
+    expected_sig = HTTP2Signature.from_dict(
+        browser_signatures[expected_signature]["signature"]["http2"]
+    )
+
+    equals, msg = sig.equals(expected_sig)
+    assert equals, msg
+
+
+def _http3_transport_parameters(text, auto_ids=()):
+    """Normalize option hex literals and explicitly variable QUIC values."""
+    result = {}
+    for item in text.split(";"):
+        key, separator, value = item.partition(":")
+        if value.startswith("0x"):
+            value = value[2:]
+        if key in auto_ids and value:
+            value = "AUTO"
+        result[key] = value if separator else None
+    return result
+
+
+def _assert_http3_signature(response, expected):
+    actual = response["http3"]
+    if "perk_text_normalized" in expected:
+        assert actual["perk_text_normalized"] == expected["perk_text_normalized"]
+    else:
+        # The endpoint may append fields absent from option-derived expectations.
+        parts = actual["perk_text_normalized"].split("|", 3)
+        assert len(parts) >= 3, "HTTP/3 fingerprint must contain settings, order and transport parameters"
+        settings, order, transport = parts[:3]
+        assert settings == expected["settings"]
+        assert order.replace(",", "") == expected["pseudo_headers_order"]
+        parameters = _http3_transport_parameters(expected["quic_transport_parameters"])
+        auto_ids = {key for key, value in parameters.items() if value == "AUTO"}
+        assert _http3_transport_parameters(transport, auto_ids) == parameters
+
+    # Current API responses use name/value records; older captures use a map.
+    actual_headers = actual["headers"]
+    if isinstance(actual_headers, list):
+        actual_headers = {header["name"]: header["value"] for header in actual_headers}
+    for name, value in expected["headers"].items():
+        observed = actual_headers.get(name)
+        assert observed == value, f"HTTP/3 header {name}: {observed!r} != {value!r}"
+
+    # Option-only profiles do not contain a complete QUIC TLS capture.
+    if "ja3_text" in expected:
+        assert response["tls"]["ja3"]["text"] == expected["ja3_text"]
+    if "signature_algorithms" in expected:
+        signature_algorithms = next(
+            extension
+            for extension in response["tls"]["extensions"]
+            if extension["name"] == "signature_algorithms"
+        )
+        assert signature_algorithms["data"]["algorithms"] == expected[
+            "signature_algorithms"
+        ]
+
+
+@pytest.mark.parametrize(
+    "curl_binary, env_vars, ld_preload, profile", HTTP3_CLIENTS
+)
+def test_http3_fingerprint(
+    pytestconfig, browser_signatures, curl_binary, env_vars, ld_preload, profile
+):
+    """Compare stable HTTP/3, QUIC, and QUIC TLS fingerprint fields."""
+    curl_binary = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", curl_binary
+    )
+    expected = browser_signatures[profile]["signature"]["http3"]
+    env_vars = dict(env_vars or {})
+    if ld_preload:
+        if not sys.platform.startswith("linux"):
+            pytest.skip()
+        env_vars["CURL_IMPERSONATE"] = profile
+        _set_ld_preload(
+            env_vars,
+            os.path.join(pytestconfig.getoption("install_dir"), "lib", ld_preload),
+        )
+
+    with tempfile.TemporaryDirectory() as tmpdir:
+        output = os.path.join(tmpdir, "fingerprint.json")
+        for attempt in range(2):
+            ret = _run_curl(
+                curl_binary,
+                env_vars=env_vars,
+                extra_args=["--http3-only"],
+                urls=["https://fp.impersonate.pro/api/http3"],
+                output=output,
+            )
+            if ret == 0:
+                break
+            logging.warning("HTTP/3 fingerprint attempt %d failed", attempt + 1)
+        assert ret == 0
+
+        with open(output, "r") as f:
+            response = json.load(f)
+
+    assert "http3" in response, response.get("info", response)
+    _assert_http3_signature(response, expected)
+
+
+@pytest.mark.parametrize("proxy_scheme", ["socks5", "socks5h"])
+@pytest.mark.parametrize("http3_option", ["--http3", "--http3-only"])
+def test_http3_through_socks_udp_proxy(
+    pytestconfig, socks5_udp_proxy, proxy_scheme, http3_option
+):
+    """HTTP/3 must use SOCKS5 UDP ASSOCIATE for proxied QUIC traffic."""
+    curl_binary = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", "curl-impersonate"
+    )
+
+    with tempfile.TemporaryDirectory() as tmpdir:
+        output = os.path.join(tmpdir, "fingerprint.json")
+        proxy_used = os.path.join(tmpdir, "proxy-used.txt")
+        for attempt in range(2):
+            ret = _run_curl(
+                curl_binary,
+                env_vars=None,
+                extra_args=[
+                    "--impersonate",
+                    "chrome146",
+                    http3_option,
+                    "--proxy",
+                    f"{proxy_scheme}://{socks5_udp_proxy}",
+                    "--noproxy",
+                    "",
+                    "--write-out",
+                    f"%output{{{proxy_used}}}%{{proxy_used}}",
+                ],
+                urls=["https://fp.impersonate.pro/api/http3"],
+                output=output,
+            )
+            if ret == 0:
+                break
+            logging.warning(
+                "HTTP/3 (%s) through %s proxy attempt %d failed",
+                http3_option,
+                proxy_scheme,
+                attempt + 1,
+            )
+        assert ret == 0
+
+        with open(output, "r") as f:
+            response = json.load(f)
+        with open(proxy_used, "r") as f:
+            assert f.read() == "1"
+
+    assert "http3" in response, response.get("info", response)
+
+
+@pytest.mark.parametrize(
+    "curl_binary, env_vars, ld_preload, profile", HTTP3_CLIENTS
+)
+async def test_http3_fallback_to_http2(
+    pytestconfig,
+    nghttpd,
+    browser_signatures,
+    curl_binary,
+    env_vars,
+    ld_preload,
+    profile,
+):
+    """HTTP/3 preferred mode must retain the profile when falling back to H2."""
+    curl_binary = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", curl_binary
+    )
+    env_vars = dict(env_vars or {})
+    if ld_preload:
+        if not sys.platform.startswith("linux"):
+            pytest.skip()
+        env_vars["CURL_IMPERSONATE"] = profile
+        _set_ld_preload(
+            env_vars,
+            os.path.join(pytestconfig.getoption("install_dir"), "lib", ld_preload),
+        )
+    ret = _run_curl(
+        curl_binary,
+        env_vars=env_vars,
+        extra_args=["--http3", "-k"],
+        urls=["https://localhost:8443"],
+    )
+    assert ret == 0
+
+    output = await _read_proc_output(nghttpd, timeout=2)
+    assert len(output) > 0
+
+    actual = parse_nghttpd_log(output)
+    expected = HTTP2Signature.from_dict(
+        browser_signatures[profile]["signature"]["http2"]
+    )
+    equals, msg = actual.equals(expected)
+    assert equals, msg
+
+
+
+@pytest.mark.parametrize(
+    "curl_binary, env_vars, ld_preload",
+    [
+        (
+            "minicurl",
+            {"CURL_IMPERSONATE": "chrome101", "CURL_IMPERSONATE_HEADERS": "no"},
+            "libcurl-impersonate",
+        ),
+    ],
+)
+async def test_no_builtin_headers(
+    pytestconfig, nghttpd, curl_binary, env_vars, ld_preload
+):
+    """
+    Ensure the built-in headers of libcurl-impersonate are not added when
+    the CURL_IMPERSONATE_HEADERS environment variable is set to "no".
+    """
+    curl_binary = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", curl_binary
+    )
+
+    if not sys.platform.startswith("linux"):
+        pytest.skip()
+
+    _set_ld_preload(
+        env_vars,
+        os.path.join(pytestconfig.getoption("install_dir"), "lib", ld_preload),
+    )
+
+    # Use some custom headers with a specific order.
+    # We will test that the headers are sent in the exact given order, as
+    # it is important for users to be able to control the exact headers
+    # content and order.
+    headers = [
+        "X-Hello: World",
+        "Accept: application/json",
+        "X-Goodbye: World",
+        "Accept-Encoding: deflate, gzip, br" "X-Foo: Bar",
+        "User-Agent: curl-impersonate",
+    ]
+    header_args = list(itertools.chain(*[["-H", header] for header in headers]))
+
+    ret = _run_curl(
+        curl_binary,
+        env_vars=env_vars,
+        extra_args=["-k"] + header_args,
+        urls=["https://localhost:8443"],
+    )
+    assert ret == 0
+
+    output = await _read_proc_output(nghttpd, timeout=5)
+
+    assert len(output) > 0
+    sig = parse_nghttpd_log(output)
+    for frame in sig.frames:
+        if frame.frame_type == "HEADERS":
+            headers_frame = frame
+    for i, header in enumerate(headers_frame.headers):
+        assert header.lower() == headers[i].lower()
+
+
+@pytest.mark.parametrize(
+    "curl_binary, env_vars, ld_preload",
+    [
+        (
+            "minicurl",
+            {"CURL_IMPERSONATE": "chrome101"},
+            "libcurl-impersonate",
+        ),
+        (
+            "minicurl",
+            {"CURL_IMPERSONATE": "chrome101", "CURL_IMPERSONATE_HEADERS": "no"},
+            "libcurl-impersonate",
+        ),
+    ],
+)
+async def test_user_agent(pytestconfig, nghttpd, curl_binary, env_vars, ld_preload):
+    """
+    Ensure that any user-agent set with CURLOPT_HTTPHEADER will override
+    the one set by libcurl-impersonate.
+    """
+    curl_binary = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", curl_binary
+    )
+
+    if not sys.platform.startswith("linux"):
+        pytest.skip()
+
+    _set_ld_preload(
+        env_vars,
+        os.path.join(pytestconfig.getoption("install_dir"), "lib", ld_preload),
+    )
+
+    user_agent = "My-User-Agent"
+
+    ret = _run_curl(
+        curl_binary,
+        env_vars=env_vars,
+        extra_args=["-k", "-H", f"User-Agent: {user_agent}"],
+        urls=["https://localhost:8443"],
+    )
+    assert ret == 0
+
+    output = await _read_proc_output(nghttpd, timeout=5)
+
+    assert len(output) > 0
+
+    sig = parse_nghttpd_log(output)
+    for frame in sig.frames:
+        if frame.frame_type == "HEADERS":
+            headers_frame = frame
+    assert any(
+        [header.lower().startswith("user-agent:") for header in headers_frame.headers]
+    )
+
+    for header in headers_frame.headers:
+        if header.lower().startswith("user-agent:"):
+            assert header[len("user-agent:") :].strip() == user_agent
+
+
+@pytest.mark.parametrize(
+    "curl_binary, env_vars, ld_preload",
+    [
+        (
+            "minicurl",
+            {"CURL_IMPERSONATE": "chrome101"},
+            "libcurl-impersonate",
+        ),
+        (
+            "minicurl",
+            {"CURL_IMPERSONATE": "chrome101", "CURL_IMPERSONATE_HEADERS": "no"},
+            "libcurl-impersonate",
+        ),
+    ],
+)
+async def test_user_agent_curlopt_useragent(
+    pytestconfig, nghttpd, curl_binary, env_vars, ld_preload
+):
+    """
+    Ensure that any user-agent set with CURLOPT_USERAGENT will override
+    the one set by libcurl-impersonate. See:
+    https://github.com/lwthiker/curl-impersonate/issues/51
+    """
+    curl_binary = os.path.join(
+        pytestconfig.getoption("install_dir"), "bin", curl_binary
+    )
+
+    if not sys.platform.startswith("linux"):
+        pytest.skip()
+
+    _set_ld_preload(
+        env_vars,
+        os.path.join(pytestconfig.getoption("install_dir"), "lib", ld_preload),
+    )
+
+    user_agent = "My-User-Agent"
+
+    ret = _run_curl(
+        curl_binary,
+        env_vars=env_vars,
+        extra_args=["-k", "-A", user_agent],
+        urls=["https://localhost:8443"],
+    )
+    assert ret == 0
+
+    output = await _read_proc_output(nghttpd, timeout=5)
+
+    assert len(output) > 0
+
+    sig = parse_nghttpd_log(output)
+    for frame in sig.frames:
+        if frame.frame_type == "HEADERS":
+            headers_frame = frame
+    headers = headers_frame.headers
+    assert any([header.lower().startswith("user-agent:") for header in headers])
+
+    for header in headers:
+        if header.lower().startswith("user-agent:"):
+            assert header[len("user-agent:") :].strip() == user_agent

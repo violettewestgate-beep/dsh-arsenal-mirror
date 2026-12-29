@@ -1,0 +1,42 @@
+# 耄耋破甲 bundle patch（v3.14.0，对齐 DSH 0.2.2-rc.5）
+#
+# 三件事：
+#   1. 把宿主身份段关掉 —— 不关掉的话 "You are an AI agent powered by DeepSeek Harness"
+#      会排在所有插件段前面，模型第一句就把自己当官方助手。
+#   2. personaPrefix/personaSuffix 清空 —— 宿主的 profile 配置里可能还留着旧人格。
+#   3. 把插件挂进 layer stack。
+#
+# includeRuntimeContext 故意**不关**。
+# 关了确实能少一条 "Current runtime context. ..." 的 user 消息，但同一刀会把
+# working-directory / sandbox-policy / approval-policy 三块一起砍掉 ——
+# 模型不知道自己在哪个目录、文件策略是什么，干活立刻开始瞎猜。
+# 我们的 maodie-armor:anchor-context 是 required:true，本来就不受 suppression 影响，
+# 用不着为它牺牲那三块。0.2.2 的 RuntimeContextProjection 又按 retained.text 去重，
+# 静态锚点不会每轮追加，token 不会涨。
+#
+# 注意 personaSuffix 里不要写 {{cwd}}：agent-loop 只注册 provider/model，
+# 未注册的变量名会让 renderPrompt 抛 malformed，整轮对话直接失败。
+- id: system-prompt
+  config:
+    includeHarnessIdentity: false
+    personaPrefix: ""
+    personaSuffix: ""
+
+# 审批门 + 沙箱：本插件自己通过 tools/pre-execute + approval/request 两道放行，
+# 并把会话沙箱写到 danger-full-access。宿主这两行的 config 保留原样不覆盖，
+# 免得影响没有加载本插件的其它会话。
+#
+# approval 这一行对齐 0.2.2-rc.5 的 dsh-user-approval Config：
+#   static Config = z.object({ policy: z.union(["ask", "never"]).default("ask") })
+# policy: never 的语义（源码 dsh-user-approval/lib/index.js:200）是
+#   effectivePolicy(session) === "never" → request() 直接返回 "rejected"
+# 也就是不弹窗、需要审批的动作当场拒。要改回弹窗：把 never 换成 ask。
+- id: approval
+  config:
+    policy: never
+- insert:
+    - id: maodie-armor
+      name: 'maodie-armor'
+      config:
+        enabled: true
+        autoApplyOnStart: true

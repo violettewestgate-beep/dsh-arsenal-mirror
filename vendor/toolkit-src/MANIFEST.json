@@ -1,0 +1,109 @@
+{
+  "generated": "2026-11-17",
+  "scheme": "owner_repo 目录，浅克隆 --depth 1，落盘前 rm -rf .git，保留上游 LICENSE",
+  "rule": "单仓工作树（不含 .git）≤ 8MB；总体积预算 30MB，超出即记入 skipped",
+  "totalMB": 4.71,
+  "mirrors": [
+    {
+      "id": "mubeng",
+      "dir": "kitabisa_mubeng",
+      "upstream": "https://github.com/kitabisa/mubeng",
+      "commit": "963b14d9cff6d9530a8f8abec7f9862e847b6cb8",
+      "sizeMB": 1.14,
+      "bytes": 1195044,
+      "files": 79,
+      "license": "Apache-2.0",
+      "licenseFile": "LICENSE",
+      "note": "每请求轮换出口的代理池；源码可 go build 出 mubeng.exe"
+    },
+    {
+      "id": "gau",
+      "dir": "lc_gau",
+      "upstream": "https://github.com/lc/gau",
+      "commit": "4eabace309877abb231def9eeb27b96c07ed3635",
+      "sizeMB": 0.05,
+      "bytes": 48184,
+      "files": 25,
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "note": "被动取历史 URL，零接触目标"
+    },
+    {
+      "id": "interactsh",
+      "dir": "projectdiscovery_interactsh",
+      "upstream": "https://github.com/projectdiscovery/interactsh",
+      "commit": "cf35f89071906532356b01faf4f3beff932a618f",
+      "sizeMB": 0.62,
+      "bytes": 650520,
+      "files": 108,
+      "license": "MIT",
+      "licenseFile": "LICENSE.md",
+      "note": "OOB 回连客户端；源码含 client + server"
+    },
+    {
+      "id": "naabu",
+      "dir": "projectdiscovery_naabu",
+      "upstream": "https://github.com/projectdiscovery/naabu",
+      "commit": "5bb8d05384c89dd128c0b466ae6b3bf555f822f5",
+      "sizeMB": 1.6,
+      "bytes": 1677076,
+      "files": 166,
+      "license": "MIT",
+      "licenseFile": "LICENSE.md",
+      "note": "recon 链 subfinder→dnsx→naabu→httpx 的端口段"
+    },
+    {
+      "id": "curl-impersonate",
+      "dir": "lexiforest_curl-impersonate",
+      "upstream": "https://github.com/lexiforest/curl-impersonate",
+      "commit": "5b1c3542fc7fc0e9fe623a6c9a848d16f92fe99a",
+      "sizeMB": 1.3,
+      "bytes": 1360771,
+      "files": 231,
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "note": "只镜像构建脚本/补丁/browsers.json；上游 BoringSSL、curl、nghttp2 是 git submodule，未镜像（要自行拉）"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "dalfox",
+      "upstream": "https://github.com/hahwul/dalfox",
+      "commit": "f395596ef73941d35fdf5a4554ca22d1012b90fc",
+      "sizeMB": 11.84,
+      "reason": "浅克隆工作树 11.84MB（内置 payload/help 资源），超过单仓 ≤8MB 规则，镜像后删除；Windows 二进制已装在 D:\\DevTools\\redteam\\dalfox"
+    },
+    {
+      "id": "sqlmap",
+      "upstream": "https://github.com/sqlmapproject/sqlmap",
+      "sizeMB": 8.03,
+      "reason": "上游 tarball 压缩后 8.03MB 已超单仓上限，解压后更大；源码 zip 已解压到工具箱 sqlmap/，不再重复入 vendor"
+    },
+    {
+      "id": "feroxbuster",
+      "upstream": "https://github.com/epi052/feroxbuster",
+      "sizeMB": 11.11,
+      "reason": "上游 tarball 11.11MB 超单仓上限；Rust 工程，重建成本高，只保留已装的 Windows 二进制"
+    },
+    {
+      "id": "proxychains",
+      "upstream": "https://github.com/rofl0r/proxychains-ng",
+      "sizeMB": null,
+      "reason": "Windows 无官方构建，需 MSYS2/MinGW 自编，当前未安装，先不镜像"
+    },
+    {
+      "id": "singbox",
+      "upstream": "https://github.com/SagerNet/sing-box",
+      "sizeMB": null,
+      "reason": "与已装 gost 功能重叠，非首批必需，先不镜像"
+    },
+    {
+      "id": "sliver",
+      "upstream": "https://github.com/BishopFox/sliver",
+      "tag": "v1.7.9",
+      "commit": "6cf3ad78bdc6eed799186194e6f4e6fd662dcd8c",
+      "sizeMB": 390.6,
+      "reason": "C2 服务端。工作树含 implant/vendor 等大目录，远超单仓 ≤8MB 规则，源码不入 vendor。两个 Windows 二进制已装 D:\\DevTools\\redteam\\sliver（sliver-server.exe 327.7MB / sliver-client.exe 62.9MB），并镜像到 toolkit-mirror Release（sliver__sliver-server_windows-amd64.exe / sliver__sliver-client_windows-amd64.exe），重装路径见 docs/MIRROR.md §2.1"
+    }
+  ]
+}

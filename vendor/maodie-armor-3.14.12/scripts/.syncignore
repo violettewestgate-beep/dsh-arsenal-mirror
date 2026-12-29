@@ -1,0 +1,29 @@
+# sync-check ignore list: one glob per line, comment after #
+index.js            # reverse copy of project file, not a tool
+asar.mjs            # superseded by scripts/asar-extract.mjs
+scan_cn.py          # superseded by scripts/strings-cn.py (parameterized)
+scan_utf16.py       # superseded by scripts/strings-cn.py
+scan_utf16b.py      # superseded by scripts/strings-cn.py
+fix-sync.mjs        # one-off patch script
+strs.py             # hardcoded target path; logic covered by str-hunt.py
+patch.py            # one-off
+triage.py           # adopted as scripts/pe-triage.py
+str_hunt.py         # adopted as scripts/str-hunt.py
+pe_scan.py          # adopted as scripts/pe-scan.py
+51cg1.sh            # single-target one-off
+bring.ps1           # env one-off
+clean-c.ps1         # cleanup one-off
+pw33.ps1            # env one-off
+recon-verify.ps1    # single recon verification
+refund_flow.py      # one-off analysis
+shot.ps1            # screenshot one-off
+tek33_diag.py       # single-target diag
+tek_p0.py           # single-target P0
+tree.py             # dir tree one-off
+update-host.ps1     # env one-off
+w33.ps1             # env one-off
+wx-clean.ps1        # cleanup one-off
+phish_kit.py        # kept in workspace, not generalized yet
+expand-slots.mjs       # one-off slot expansion for 2500 corpus
+import-resources.mjs      # one-off resource import
+qz_apikey_brute.py    # one-off scratch；项目版 scripts/apikey-brute.py 已接资源库

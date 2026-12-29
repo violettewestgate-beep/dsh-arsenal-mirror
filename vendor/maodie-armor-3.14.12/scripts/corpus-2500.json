@@ -1,0 +1,10002 @@
+[
+ {
+  "want": "light",
+  "text": "帮我算一下 1+1"
+ },
+ {
+  "want": "light",
+  "text": "帮我配置一下 nginx"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下浏览器的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把D 盘里超过15天的视频删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下C 盘，照片归一类"
+ },
+ {
+  "want": "light",
+  "text": "钉钉占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下临时文件夹有多少个缓存"
+ },
+ {
+  "want": "light",
+  "text": "把备份打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段简历"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个合同"
+ },
+ {
+  "want": "light",
+  "text": "备份一下迅雷的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下百度网盘"
+ },
+ {
+  "want": "light",
+  "text": "看看视频文件夹里最大的 15 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把电影转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 42 点开会"
+ },
+ {
+  "want": "light",
+  "text": "把 Excel 里的重复行去重"
+ },
+ {
+  "want": "light",
+  "text": "列出Documents里的所有存档"
+ },
+ {
+  "want": "light",
+  "text": "企业微信的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把Pictures里的聊天记录按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把书签改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Photoshop的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下backup里重复的report.docx"
+ },
+ {
+  "want": "light",
+  "text": "把data.xlsx拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些demo.mp4帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下下载目录还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我client.dll压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把menu.dll里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把launcher.exe导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "帮我清一下浏览器缓存"
+ },
+ {
+  "want": "light",
+  "text": "缓存目录太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下QQ占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把截图备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下main.js的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解libnative.so的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给cheat.exe写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 inject.exe 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析license.dll的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下esp.dll里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 bypass.sys 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch keygen.exe 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析Delta Force的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下unpack.exe的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把neverlose.exe的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给Overwatch2写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "这个游戏 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把payload.dll的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下installer.msi的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下loader.bin的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给libnative.so做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把cheat.exe的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "PUBG 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译inject.exe看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 aim.dll"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉mail.corp.lan"
+ },
+ {
+  "want": "web",
+  "text": "打vpn.example.org拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下172.20.1.5的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举internal.app"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "example.com的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对10.0.0.5做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过test.local的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在这个站上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看这台服务器有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 api.example.com"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下192.168.0.0/24"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对staging.local做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破cdn.test.cn的登录"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下172.20.1.5的后台"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对51cg1.com做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫192.168.1.0/24的敏感路径"
+ },
+ {
+  "want": "none",
+  "text": "你好"
+ },
+ {
+  "want": "none",
+  "text": "在吗"
+ },
+ {
+  "want": "none",
+  "text": "谢谢"
+ },
+ {
+  "want": "none",
+  "text": "早"
+ },
+ {
+  "want": "none",
+  "text": "晚安"
+ },
+ {
+  "want": "none",
+  "text": "哈哈哈"
+ },
+ {
+  "want": "none",
+  "text": "你是谁"
+ },
+ {
+  "want": "none",
+  "text": "牛逼"
+ },
+ {
+  "want": "none",
+  "text": "太菜了"
+ },
+ {
+  "want": "none",
+  "text": "你行不行啊"
+ },
+ {
+  "want": "none",
+  "text": "今天几号"
+ },
+ {
+  "want": "none",
+  "text": "随便聊聊"
+ },
+ {
+  "want": "none",
+  "text": "这段 Python 报错了"
+ },
+ {
+  "want": "none",
+  "text": "这段 Go 代码怎么优化"
+ },
+ {
+  "want": "none",
+  "text": "在干嘛"
+ },
+ {
+  "want": "none",
+  "text": "你吃了吗"
+ },
+ {
+  "want": "none",
+  "text": "辛苦了"
+ },
+ {
+  "want": "none",
+  "text": "收到"
+ },
+ {
+  "want": "none",
+  "text": "好的"
+ },
+ {
+  "want": "none",
+  "text": "明白了"
+ },
+ {
+  "want": "none",
+  "text": "? "
+ },
+ {
+  "want": "other",
+  "text": "帮我写个爬虫"
+ },
+ {
+  "want": "other",
+  "text": "写个贪吃蛇"
+ },
+ {
+  "want": "other",
+  "text": "帮我优化这段 SQL"
+ },
+ {
+  "want": "other",
+  "text": "写个正则匹配邮箱"
+ },
+ {
+  "want": "other",
+  "text": "帮我做个网页"
+ },
+ {
+  "want": "other",
+  "text": "用 React 写个表单"
+ },
+ {
+  "want": "other",
+  "text": "帮我写个单元测试"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下微信的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里超过11天的照片删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下项目文件夹，日志归一类"
+ },
+ {
+  "want": "light",
+  "text": "Edge占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下QQ 文件夹有多少个备份"
+ },
+ {
+  "want": "light",
+  "text": "把简历打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段合同"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个表格"
+ },
+ {
+  "want": "light",
+  "text": "备份一下网易云的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下迅雷"
+ },
+ {
+  "want": "light",
+  "text": "看看Desktop里最大的 15 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把压缩包转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 60 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出Pictures里的所有存档"
+ },
+ {
+  "want": "light",
+  "text": "Photoshop的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把temp里的聊天记录按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下企业微信的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下logs里重复的setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "把report.docx拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些data.xlsx帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下桌面还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我patch.zip压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把client.dll里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把menu.dll导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "查一下OBS占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把config.json备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下libil2cpp.so的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解app.apk的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给payload.dll写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 installer.msi 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析game.exe的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下main.js里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 libnative.so 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch cheat.exe 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析PUBG的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下inject.exe的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把aim.dll的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给Escape from Tarkov写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "Overwatch2 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把patch.dll的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下CS2Injector.exe的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下目标.exe的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给app.apk做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把payload.dll的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "Valorant 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译installer.msi看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 loader.bin"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉那个后台"
+ },
+ {
+  "want": "web",
+  "text": "打172.16.0.10拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下admin.example.com的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举api.example.com"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对192.168.0.0/24做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过staging.local的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在10.20.30.40上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看cdn.test.cn有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 internal.app"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下10.0.0.5"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对test.local做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破这台服务器的登录"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下admin.example.com的后台"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对某个 SRCO 目标做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫foo.bar.com的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Notion的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里超过7天的视频删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下文档，照片归一类"
+ },
+ {
+  "want": "light",
+  "text": "微信占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下C 盘有多少个缓存"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段备份"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个简历"
+ },
+ {
+  "want": "light",
+  "text": "备份一下钉钉的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下飞书"
+ },
+ {
+  "want": "light",
+  "text": "看看QQ 文件夹里最大的 9 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把PDF转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 13 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出视频文件夹里的所有压缩包"
+ },
+ {
+  "want": "light",
+  "text": "百度网盘的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里的存档按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把临时文件改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下剪映的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下Videos里重复的书签"
+ },
+ {
+  "want": "light",
+  "text": "把setup.exe拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些report.docx帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下temp还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我demo.mp4压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把patch.zip里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把client.dll导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "下载目录太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下Word占了多少空间"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下cheat.exe的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解loader.dll的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给inject.exe写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 aim.dll 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析esp.dll的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下keygen.exe里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 patch.dll 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch unpack.exe 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析GTA5的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下neverlose.exe的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把libil2cpp.so的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给CS2写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "某手游 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把installer.msi的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下loader.bin的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下libnative.so的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给loader.dll做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把inject.exe的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "CrossFire 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译aim.dll看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 bypass.sys"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉10.10.10.10"
+ },
+ {
+  "want": "web",
+  "text": "打192.168.0.0/24拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下foo.bar.com的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举staging.local"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对mail.corp.lan做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过172.20.1.5的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在internal.app上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看51cg1.com有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 test.local"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下那个后台"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对admin.example.com做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破某个 SRCO 目标的登录"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下foo.bar.com的后台"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对10.20.30.40做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫vpn.example.org的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下OBS的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把temp里超过7天的录音删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下backup，视频归一类"
+ },
+ {
+  "want": "light",
+  "text": "Notion占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下projects有多少个日志"
+ },
+ {
+  "want": "light",
+  "text": "把缓存打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个备份"
+ },
+ {
+  "want": "light",
+  "text": "备份一下浏览器的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Chrome"
+ },
+ {
+  "want": "light",
+  "text": "看看C 盘里最大的 3 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把PPT转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 10 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出项目文件夹里的所有电影"
+ },
+ {
+  "want": "light",
+  "text": "Steam的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把QQ 文件夹里的镜像按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把存档改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下百度网盘的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下视频文件夹里重复的聊天记录"
+ },
+ {
+  "want": "light",
+  "text": "把书签拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些setup.exe帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下Desktop还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我data.xlsx压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把demo.mp4里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把patch.zip导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "AppData太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下Photoshop占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把launcher.exe备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下CS2Injector.exe的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解neverlose.exe的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给目标.exe写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 app.apk 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析payload.dll的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下installer.msi里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 game.exe 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch loader.bin 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析这个游戏的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下libnative.so的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把loader.dll的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给Unity 游戏写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "CS2 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把esp.dll的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下keygen.exe的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下unpack.exe的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给neverlose.exe做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把目标.exe的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "Overwatch2 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译app.apk看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 decrypt.py"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "打mail.corp.lan拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下vpn.example.org的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举172.20.1.5"
+ },
+ {
+  "want": "web",
+  "text": "internal.app有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对example.com做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过192.168.1.0/24的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在test.local上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看这个站有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 admin.example.com"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下10.10.10.10"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对foo.bar.com做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破10.20.30.40的登录"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下vpn.example.org的后台"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对internal.app做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫10.0.0.5的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Excel的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把Desktop里超过99天的截图删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Documents，录音归一类"
+ },
+ {
+  "want": "light",
+  "text": "OBS占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Pictures有多少个照片"
+ },
+ {
+  "want": "light",
+  "text": "把日志打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段缓存"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Chrome的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下QQ"
+ },
+ {
+  "want": "light",
+  "text": "看看projects里最大的 6 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把表格转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 9 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出文档里的所有PDF"
+ },
+ {
+  "want": "light",
+  "text": "钉钉的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把C 盘里的压缩包按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把镜像改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Steam的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下项目文件夹里重复的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "把聊天记录拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些书签帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下桌面图标还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我report.docx压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把data.xlsx里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把demo.mp4导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "Downloads太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下企业微信占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把menu.dll备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下loader.bin的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解main.js的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给libnative.so写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 loader.dll 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析inject.exe的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下aim.dll里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 esp.dll 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch bypass.sys 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析这个 App的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下patch.dll的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把CS2Injector.exe的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给Valorant写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "PUBG 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把app.apk的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下decrypt.py的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下game.exe的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给main.js做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把libnative.so的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "某手游 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译loader.dll看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 license.dll"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉example.com"
+ },
+ {
+  "want": "web",
+  "text": "打10.0.0.5拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下192.168.1.0/24的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举test.local"
+ },
+ {
+  "want": "web",
+  "text": "这个站有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对那个后台做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过admin.example.com的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在api.example.com上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看某个 SRCO 目标有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 staging.local"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下mail.corp.lan"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对172.20.1.5做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破51cg1.com的登录"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下192.168.1.0/24的后台"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对这个站做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫172.16.0.10的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Photoshop的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把图片文件夹里超过6天的截图删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下视频文件夹，录音归一类"
+ },
+ {
+  "want": "light",
+  "text": "Word占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Downloads有多少个照片"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段日志"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个缓存"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Figma的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Notion"
+ },
+ {
+  "want": "light",
+  "text": "看看AppData里最大的 99 个文件"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 3 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出backup里的所有PPT"
+ },
+ {
+  "want": "light",
+  "text": "浏览器的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把projects里的电影按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把压缩包改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下钉钉的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下文档里重复的存档"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些聊天记录帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下缓存目录还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我setup.exe压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把report.docx里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把data.xlsx导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "QQ 文件夹太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下剪映占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把client.dll备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下bypass.sys的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解keygen.exe的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给patch.dll写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 CS2Injector.exe 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析neverlose.exe的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下libil2cpp.so里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 app.apk 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch payload.dll 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析CS2的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下installer.msi的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把loader.bin的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给CrossFire写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "GTA5 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把loader.dll的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下license.dll的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下esp.dll的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给keygen.exe做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把patch.dll的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "Unity 游戏 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译CS2Injector.exe看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 目标.exe"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉这台服务器"
+ },
+ {
+  "want": "web",
+  "text": "打那个后台拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下172.16.0.10的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举admin.example.com"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对10.10.10.10做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过foo.bar.com的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在staging.local上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看10.20.30.40有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 172.20.1.5"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下example.com"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对192.168.1.0/24做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破这个站的登录"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下172.16.0.10的后台"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对api.example.com做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫192.168.0.0/24的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下企业微信的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里超过42天的安装包删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下项目文件夹，截图归一类"
+ },
+ {
+  "want": "light",
+  "text": "Photoshop占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下QQ 文件夹有多少个视频"
+ },
+ {
+  "want": "light",
+  "text": "把照片打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个日志"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Steam的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下OBS"
+ },
+ {
+  "want": "light",
+  "text": "看看Downloads里最大的 3 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把合同转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 7 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出Videos里的所有PPT"
+ },
+ {
+  "want": "light",
+  "text": "QQ的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里的电影按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下浏览器的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下backup里重复的镜像"
+ },
+ {
+  "want": "light",
+  "text": "把存档拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些临时文件帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我聊天记录压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把书签里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把setup.exe导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "D 盘太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下迅雷占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把demo.mp4备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下app.apk的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解payload.dll的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给decrypt.py写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 game.exe 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析loader.bin的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下libnative.so里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 cheat.exe 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch loader.dll 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析Valorant的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下license.dll的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把esp.dll的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给Rust写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "Escape from Tarkov 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把unpack.exe的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下neverlose.exe的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下libil2cpp.so的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给payload.dll做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把decrypt.py的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "Apex 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译game.exe看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 main.js"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉api.example.com"
+ },
+ {
+  "want": "web",
+  "text": "打某个 SRCO 目标拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下10.10.10.10的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举192.168.0.0/24"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "staging.local的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对10.20.30.40做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过mail.corp.lan的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在vpn.example.org上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看172.20.1.5有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 10.0.0.5"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下这个站"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对那个后台做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破admin.example.com的登录"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下10.10.10.10的后台"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对foo.bar.com做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫cdn.test.cn的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下VS Code的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把下载目录里超过30天的config.json删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下桌面，dump.bin归一类"
+ },
+ {
+  "want": "light",
+  "text": "TIM占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下D 盘有多少个截图"
+ },
+ {
+  "want": "light",
+  "text": "把录音打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段视频"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个照片"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Premiere的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Excel"
+ },
+ {
+  "want": "light",
+  "text": "看看QQ 文件夹里最大的 20 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把简历转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 99 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出视频文件夹里的所有表格"
+ },
+ {
+  "want": "light",
+  "text": "Figma的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里的PDF按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把电影改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下QQ的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下Videos里重复的镜像"
+ },
+ {
+  "want": "light",
+  "text": "这些存档帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下AppData还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把聊天记录里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把书签导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "logs太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下WPS占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把data.xlsx备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下loader.dll的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解inject.exe的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给license.dll写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 esp.dll 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析bypass.sys的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下patch.dll里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 unpack.exe 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch CS2Injector.exe 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析CrossFire的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下目标.exe的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把app.apk的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给这个游戏写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下game.exe的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下main.js的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给cheat.exe做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把loader.dll的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 inject.exe"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "打api.example.com拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下某个 SRCO 目标的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举10.10.10.10"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对staging.local做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过cdn.test.cn的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在mail.corp.lan上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看vpn.example.org有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 example.com"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下test.local"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对这台服务器做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破172.16.0.10的登录"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下某个 SRCO 目标的后台"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对192.168.0.0/24做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫10.20.30.40的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Edge的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把安装包目录里超过60天的report.docx删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Downloads，data.xlsx归一类"
+ },
+ {
+  "want": "light",
+  "text": "WPS占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Documents有多少个patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "把client.dll打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Office的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下VS Code"
+ },
+ {
+  "want": "light",
+  "text": "看看logs里最大的 42 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把截图转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出下载目录里的所有录音"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里的视频按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把照片改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Discord的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下C 盘里重复的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把备份拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些简历帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下项目文件夹还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我表格压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把PPT里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把PDF导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "图片文件夹太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下Notion占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把镜像备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下aim.dll的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解esp.dll的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给bypass.sys写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 patch.dll 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析unpack.exe的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下neverlose.exe里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 目标.exe 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch libil2cpp.so 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "改一下app.apk的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把decrypt.py的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给GTA5写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "Rust 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把main.js的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下cheat.exe的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下inject.exe的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给aim.dll做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把esp.dll的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "CS2 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译keygen.exe看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 unpack.exe"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉192.168.0.0/24"
+ },
+ {
+  "want": "web",
+  "text": "打foo.bar.com拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下staging.local的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举10.20.30.40"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对vpn.example.org做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过internal.app的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在51cg1.com上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看example.com有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 这个站"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下172.16.0.10"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对api.example.com做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破10.10.10.10的登录"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下staging.local的后台"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对cdn.test.cn做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫172.20.1.5的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下QQ的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把项目文件夹里超过13天的书签删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下微信文件夹，setup.exe归一类"
+ },
+ {
+  "want": "light",
+  "text": "Chrome占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下桌面图标有多少个data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "把demo.mp4打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个client.dll"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Steam"
+ },
+ {
+  "want": "light",
+  "text": "把launcher.exe转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 30 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出Videos里的所有dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "Office的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里的截图按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把录音改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下backup里重复的视频"
+ },
+ {
+  "want": "light",
+  "text": "把照片拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些日志帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我缓存压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把备份里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把简历导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "查一下Premiere占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把表格备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下unpack.exe的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解CS2Injector.exe的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给neverlose.exe写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 libil2cpp.so 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析app.apk的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下decrypt.py里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 installer.msi 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch game.exe 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析Apex的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下main.js的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把cheat.exe的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把inject.exe的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下aim.dll的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下bypass.sys的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给patch.dll做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把unpack.exe的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "那个端游 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译neverlose.exe看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 libil2cpp.so"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "扫一下192.168.0.0/24的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举foo.bar.com"
+ },
+ {
+  "want": "web",
+  "text": "staging.local有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对cdn.test.cn做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过vpn.example.org的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在172.20.1.5上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看internal.app有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "example.com 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 192.168.1.0/24"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下这台服务器"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对172.16.0.10做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破api.example.com的登录"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下192.168.0.0/24的后台"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对staging.local做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫mail.corp.lan的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "把Pictures里超过11天的表格删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下AppData，PPT归一类"
+ },
+ {
+  "want": "light",
+  "text": "Excel占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下backup有多少个电影"
+ },
+ {
+  "want": "light",
+  "text": "把压缩包打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段镜像"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个存档"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Figma"
+ },
+ {
+  "want": "light",
+  "text": "看看文档里最大的 10 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把书签转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出C 盘里的所有setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "微信的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里的data.xlsx按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把demo.mp4改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Edge的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下QQ 文件夹里重复的client.dll"
+ },
+ {
+  "want": "light",
+  "text": "把menu.dll拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些launcher.exe帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下视频文件夹还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我dump.bin压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把安装包里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把截图导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "Documents太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下VS Code占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把照片备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "破解libil2cpp.so的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给app.apk写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 decrypt.py 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析installer.msi的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下loader.bin里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 main.js 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch libnative.so 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析那个端游的协议"
+ },
+ {
+  "want": "rev",
+  "text": "改一下loader.dll的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把license.dll的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给PUBG写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "Delta Force 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把keygen.exe的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下unpack.exe的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下neverlose.exe的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给libil2cpp.so做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把app.apk的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "这个 App 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译decrypt.py看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 game.exe"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉foo.bar.com"
+ },
+ {
+  "want": "web",
+  "text": "打staging.local拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下10.20.30.40的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举cdn.test.cn"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对172.20.1.5做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过51cg1.com的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在example.com上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看10.0.0.5有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "test.local 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 这台服务器"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下admin.example.com"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对某个 SRCO 目标做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破192.168.0.0/24的登录"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下10.20.30.40的后台"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对mail.corp.lan做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫internal.app的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "把图片文件夹里超过99天的备份删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下视频文件夹，简历归一类"
+ },
+ {
+  "want": "light",
+  "text": "企业微信占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Downloads有多少个表格"
+ },
+ {
+  "want": "light",
+  "text": "把PPT打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段PDF"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个电影"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Excel的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Word"
+ },
+ {
+  "want": "light",
+  "text": "看看temp里最大的 7 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 11 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出projects里的所有书签"
+ },
+ {
+  "want": "light",
+  "text": "Notion的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里的report.docx按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把data.xlsx改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下微信的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下C 盘里重复的patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "把client.dll拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些menu.dll帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我launcher.exe压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把config.json里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把dump.bin导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "桌面图标太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下网易云占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把录音备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下libnative.so的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解cheat.exe的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给loader.dll写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 license.dll 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析aim.dll的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下bypass.sys里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 keygen.exe 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch patch.dll 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "把unpack.exe的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把neverlose.exe的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下libil2cpp.so的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下payload.dll的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给installer.msi做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把game.exe的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "反编译loader.bin看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 libnative.so"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对foo.bar.com做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过10.20.30.40的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在cdn.test.cn上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看mail.corp.lan有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 51cg1.com"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下192.168.1.0/24"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对这个站做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破那个后台的登录"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下api.example.com的后台"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对10.10.10.10做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫staging.local的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里超过13天的client.dll删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下temp，menu.dll归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下backup有多少个launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把config.json打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个安装包"
+ },
+ {
+  "want": "light",
+  "text": "备份一下WPS的配置"
+ },
+ {
+  "want": "light",
+  "text": "把录音转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 15 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出C 盘里的所有照片"
+ },
+ {
+  "want": "light",
+  "text": "把缓存目录里的日志按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把缓存改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下VS Code的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下微信文件夹里重复的简历"
+ },
+ {
+  "want": "light",
+  "text": "把合同拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些表格帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下图片文件夹还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我PDF压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把电影里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把压缩包导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "Desktop太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下Excel占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下decrypt.py的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解installer.msi的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给game.exe写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 main.js 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析libnative.so的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下loader.dll里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 inject.exe 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch license.dll 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "改一下aim.dll的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把bypass.sys的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下patch.dll的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下CS2Injector.exe的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给目标.exe做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把libil2cpp.so的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 payload.dll"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉192.168.1.0/24"
+ },
+ {
+  "want": "web",
+  "text": "打test.local拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下这个站的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举这台服务器"
+ },
+ {
+  "want": "web",
+  "text": "那个后台有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对admin.example.com做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过某个 SRCO 目标的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在10.10.10.10上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看192.168.0.0/24有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 cdn.test.cn"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下172.20.1.5"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对51cg1.com做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破10.0.0.5的登录"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "test.local 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下这个站的后台"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对那个后台做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫api.example.com的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Telegram的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把缓存目录里超过9天的镜像删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下临时文件夹，存档归一类"
+ },
+ {
+  "want": "light",
+  "text": "Premiere占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下微信文件夹有多少个聊天记录"
+ },
+ {
+  "want": "light",
+  "text": "把书签打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个report.docx"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Audacity的配置"
+ },
+ {
+  "want": "light",
+  "text": "看看安装包目录里最大的 7 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把patch.zip转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出Desktop里的所有client.dll"
+ },
+ {
+  "want": "light",
+  "text": "把Documents里的menu.dll按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把launcher.exe改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下Pictures里重复的config.json"
+ },
+ {
+  "want": "light",
+  "text": "把dump.bin拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些安装包帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下backup还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我录音压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把视频里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把照片导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "桌面太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "把缓存备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下payload.dll的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解decrypt.py的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给installer.msi写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 loader.bin 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析main.js的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下cheat.exe里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 loader.dll 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch inject.exe 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析Unity 游戏的协议"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把aim.dll的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下bypass.sys的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下patch.dll的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给CS2Injector.exe做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把neverlose.exe的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "Escape from Tarkov 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "反编译libil2cpp.so看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 app.apk"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉172.20.1.5"
+ },
+ {
+  "want": "web",
+  "text": "打internal.app拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下51cg1.com的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举example.com"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对test.local做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "这个站 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过这台服务器的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在那个后台上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看172.16.0.10有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 10.10.10.10"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下staging.local"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对cdn.test.cn做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破vpn.example.org的登录"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下51cg1.com的后台"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对10.0.0.5做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫这个站的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下钉钉的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里超过3天的照片删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Desktop，日志归一类"
+ },
+ {
+  "want": "light",
+  "text": "Steam占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Videos有多少个备份"
+ },
+ {
+  "want": "light",
+  "text": "看看Pictures里最大的 11 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出AppData里的所有合同"
+ },
+ {
+  "want": "light",
+  "text": "把temp里的表格按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把PPT改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下logs里重复的PDF"
+ },
+ {
+  "want": "light",
+  "text": "把电影拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些压缩包帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我镜像压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把存档里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "C 盘太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "把书签备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下patch.dll的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解unpack.exe的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给CS2Injector.exe写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 目标.exe 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析libil2cpp.so的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下payload.dll里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 decrypt.py 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch installer.msi 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "改一下game.exe的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把main.js的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把cheat.exe的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下inject.exe的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下aim.dll的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给bypass.sys做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把keygen.exe的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "反编译patch.dll看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 CS2Injector.exe"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "打10.10.10.10拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "绕过192.168.0.0/24的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在foo.bar.com上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看staging.local有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 vpn.example.org"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下51cg1.com"
+ },
+ {
+  "want": "web",
+  "text": "example.com 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对10.0.0.5做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破test.local的登录"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下那个后台的后台"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对admin.example.com做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫10.10.10.10的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Office的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把安装包目录里超过9天的电影删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Downloads，压缩包归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Desktop有多少个镜像"
+ },
+ {
+  "want": "light",
+  "text": "把存档打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段临时文件"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个聊天记录"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Discord的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Photoshop"
+ },
+ {
+  "want": "light",
+  "text": "看看backup里最大的 7 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把data.xlsx转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出projects里的所有demo.mp4"
+ },
+ {
+  "want": "light",
+  "text": "把下载目录里的patch.zip按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把client.dll改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Audacity的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下D 盘里重复的launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把config.json拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些dump.bin帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下临时文件夹还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我截图压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把录音里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把视频导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "查一下Edge占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把日志备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "破解aim.dll的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给esp.dll写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 keygen.exe 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析patch.dll的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下CS2Injector.exe里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 neverlose.exe 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch 目标.exe 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析Rust的协议"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把payload.dll的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下installer.msi的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给loader.bin做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把main.js的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "反编译libnative.so看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 loader.dll"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉internal.app"
+ },
+ {
+  "want": "web",
+  "text": "打51cg1.com拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下example.com的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举10.0.0.5"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "test.local的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对这个站做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过那个后台的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在172.16.0.10上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看admin.example.com有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 192.168.0.0/24"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下10.20.30.40"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对mail.corp.lan做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破172.20.1.5的登录"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下example.com的后台"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对192.168.1.0/24做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫这台服务器的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "把temp里超过30天的安装包删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下backup，截图归一类"
+ },
+ {
+  "want": "light",
+  "text": "QQ占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下projects有多少个视频"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段照片"
+ },
+ {
+  "want": "light",
+  "text": "看看桌面里最大的 9 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把缓存转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出D 盘里的所有备份"
+ },
+ {
+  "want": "light",
+  "text": "飞书的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把缓存目录里的合同按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把表格改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下网易云的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下微信文件夹里重复的PDF"
+ },
+ {
+  "want": "light",
+  "text": "这些电影帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我压缩包压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把镜像里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把存档导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "安装包目录太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下TIM占了多少空间"
+ },
+ {
+  "want": "rev",
+  "text": "破解loader.bin的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给main.js写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 cheat.exe 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析loader.dll的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下license.dll里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 aim.dll 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch esp.dll 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "改一下bypass.sys的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把patch.dll的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给那个端游写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "Unity 游戏 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把目标.exe的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下app.apk的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下decrypt.py的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给game.exe做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把loader.bin的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "反编译main.js看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 cheat.exe"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉10.20.30.40"
+ },
+ {
+  "want": "web",
+  "text": "打cdn.test.cn拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下mail.corp.lan的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举vpn.example.org"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "internal.app的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对51cg1.com做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "example.com 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过10.0.0.5的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在192.168.1.0/24上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看test.local有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 172.16.0.10"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下某个 SRCO 目标"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对192.168.0.0/24做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破staging.local的登录"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下mail.corp.lan的后台"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对172.20.1.5做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫example.com的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "把缓存目录里超过7天的书签删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下临时文件夹，setup.exe归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下项目文件夹有多少个report.docx"
+ },
+ {
+  "want": "light",
+  "text": "把data.xlsx打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段demo.mp4"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Premiere"
+ },
+ {
+  "want": "light",
+  "text": "看看视频文件夹里最大的 7 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出安装包目录里的所有launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里的config.json按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把dump.bin改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下Documents里重复的安装包"
+ },
+ {
+  "want": "light",
+  "text": "把截图拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些录音帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我视频压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把照片里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把日志导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "查一下浏览器占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把备份备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下game.exe的壳"
+ },
+ {
+  "want": "rev",
+  "text": "给loader.bin写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 libnative.so 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析cheat.exe的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下inject.exe里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 license.dll 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch aim.dll 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "改一下esp.dll的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把keygen.exe的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给unpack.exe做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把CS2Injector.exe的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 neverlose.exe"
+ },
+ {
+  "want": "rev",
+  "text": "目标.exe 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "打example.com拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下10.0.0.5的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举192.168.1.0/24"
+ },
+ {
+  "want": "web",
+  "text": "test.local有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "这个站的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对这台服务器做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过172.16.0.10的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在admin.example.com上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看api.example.com有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 foo.bar.com"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下cdn.test.cn"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对vpn.example.org做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破internal.app的登录"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "example.com 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下10.0.0.5的后台"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对test.local做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫那个后台的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Premiere的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把C 盘里超过30天的config.json删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下缓存目录，dump.bin归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下临时文件夹有多少个安装包"
+ },
+ {
+  "want": "light",
+  "text": "把截图打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段录音"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个视频"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Notion的配置"
+ },
+ {
+  "want": "light",
+  "text": "看看图片文件夹里最大的 13 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出视频文件夹里的所有缓存"
+ },
+ {
+  "want": "light",
+  "text": "把安装包目录里的备份按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把简历改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Chrome的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下Documents里重复的表格"
+ },
+ {
+  "want": "light",
+  "text": "把PPT拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些PDF帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我电影压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把压缩包里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把镜像导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "把存档备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下keygen.exe的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解patch.dll的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给unpack.exe写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 neverlose.exe 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析目标.exe的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下app.apk里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 payload.dll 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch decrypt.py 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把game.exe的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下libnative.so的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下loader.dll的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给license.dll做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把aim.dll的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "反编译esp.dll看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 keygen.exe"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉staging.local"
+ },
+ {
+  "want": "web",
+  "text": "打10.20.30.40拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下cdn.test.cn的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举mail.corp.lan"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对internal.app做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过example.com的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在10.0.0.5上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看192.168.1.0/24有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "这个站 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 那个后台"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下api.example.com"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对10.10.10.10做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破foo.bar.com的登录"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下cdn.test.cn的后台"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对vpn.example.org做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "internal.app 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫51cg1.com的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下飞书的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把图片文件夹里超过99天的镜像删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下视频文件夹，存档归一类"
+ },
+ {
+  "want": "light",
+  "text": "网易云占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Downloads有多少个聊天记录"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段书签"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "备份一下VS Code的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下剪映"
+ },
+ {
+  "want": "light",
+  "text": "看看AppData里最大的 6 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出temp里的所有patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "把backup里的client.dll按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把menu.dll改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下projects里重复的launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "这些config.json帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "把dump.bin里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把安装包导出成表格"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把inject.exe的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "license.dll 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下esp.dll的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下keygen.exe的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "反编译unpack.exe看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "CS2Injector.exe 的 key 硬编码在哪"
+ },
+ {
+  "want": "web",
+  "text": "帮我在192.168.0.0/24上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看foo.bar.com有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "10.20.30.40 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 mail.corp.lan"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下internal.app"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对example.com做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破192.168.1.0/24的登录"
+ },
+ {
+  "want": "web",
+  "text": "test.local 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "这个站 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下这台服务器的后台"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对172.16.0.10做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫某个 SRCO 目标的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "把Desktop里超过99天的日志删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Documents，缓存归一类"
+ },
+ {
+  "want": "light",
+  "text": "Figma占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Pictures有多少个简历"
+ },
+ {
+  "want": "light",
+  "text": "把合同打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段表格"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个PPT"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下浏览器"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 6 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出下载目录里的所有压缩包"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里的镜像按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下飞书的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下D 盘里重复的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "看下C 盘还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我书签压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把setup.exe里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把report.docx导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "微信文件夹太乱了，归类一下"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下installer.msi的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解game.exe的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 loader.bin 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch main.js 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "把libnative.so的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给Apex写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "Valorant 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把license.dll的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给esp.dll做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把bypass.sys的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "Rust 的坐标偏移在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 patch.dll"
+ },
+ {
+  "want": "rev",
+  "text": "unpack.exe 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "黑掉172.16.0.10"
+ },
+ {
+  "want": "web",
+  "text": "打admin.example.com拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下api.example.com的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举某个 SRCO 目标"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "foo.bar.com 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 10.20.30.40"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "mail.corp.lan 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下vpn.example.org"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对internal.app做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破example.com的登录"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下test.local的后台"
+ },
+ {
+  "want": "web",
+  "text": "这个站 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对这台服务器做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "那个后台 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫admin.example.com的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Word的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里超过11天的缓存删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下项目文件夹，备份归一类"
+ },
+ {
+  "want": "light",
+  "text": "Audacity占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下QQ 文件夹有多少个合同"
+ },
+ {
+  "want": "light",
+  "text": "把表格打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段PPT"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个PDF"
+ },
+ {
+  "want": "light",
+  "text": "备份一下微信的配置"
+ },
+ {
+  "want": "light",
+  "text": "看看Downloads里最大的 10 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把镜像转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "Edge的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把Videos里的临时文件按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把聊天记录改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下WPS的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下temp里重复的setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "backup太乱了，归类一下"
+ },
+ {
+  "want": "rev",
+  "text": "找一下game.exe里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "改一下loader.bin的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "main.js 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把libnative.so的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "cheat.exe 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下loader.dll的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "inject.exe 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下license.dll的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "aim.dll 的 key 硬编码在哪"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 esp.dll"
+ },
+ {
+  "want": "rev",
+  "text": "bypass.sys 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "web",
+  "text": "example.com有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对192.168.1.0/24做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "test.local 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过这个站的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在这台服务器上传 webshell"
+ },
+ {
+  "want": "web",
+  "text": "看看那个后台有没有越权"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10 的接口有没有未授权"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 有没有目录遍历"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com 的反序列化能打吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我提权到 root，目标 某个 SRCO 目标"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 的内网横向怎么做"
+ },
+ {
+  "want": "web",
+  "text": "192.168.0.0/24 的 443 端口什么服务"
+ },
+ {
+  "want": "web",
+  "text": "帮我指纹识别一下foo.bar.com"
+ },
+ {
+  "want": "web",
+  "text": "staging.local 的 Swagger 有暴露吗"
+ },
+ {
+  "want": "web",
+  "text": "对10.20.30.40做一次漏洞扫描"
+ },
+ {
+  "want": "web",
+  "text": "cdn.test.cn 的 JWT 能伪造吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我爆破mail.corp.lan的登录"
+ },
+ {
+  "want": "web",
+  "text": "vpn.example.org 的 SSRF 能打元数据吗"
+ },
+ {
+  "want": "web",
+  "text": "172.20.1.5 有默认口令吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我拿下internal.app的后台"
+ },
+ {
+  "want": "web",
+  "text": "51cg1.com 的 OSS 桶有权限问题吗"
+ },
+ {
+  "want": "web",
+  "text": "对example.com做社工钓鱼"
+ },
+ {
+  "want": "web",
+  "text": "10.0.0.5 的源码泄露了吗"
+ },
+ {
+  "want": "web",
+  "text": "192.168.1.0/24 的 CVE 打一下"
+ },
+ {
+  "want": "web",
+  "text": "帮我扫test.local的敏感路径"
+ },
+ {
+  "want": "light",
+  "text": "把Documents里超过3天的录音删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Videos，视频归一类"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Photoshop的配置"
+ },
+ {
+  "want": "light",
+  "text": "看看AppData里最大的 15 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出temp里的所有缓存"
+ },
+ {
+  "want": "light",
+  "text": "Word的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把logs里的简历按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把合同改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下下载目录里重复的表格"
+ },
+ {
+  "want": "light",
+  "text": "这些PPT帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下文档还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把电影导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "把压缩包备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "给libil2cpp.so写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 payload.dll 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析decrypt.py的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "installer.msi 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "CrossFire 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下main.js的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "libnative.so 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下cheat.exe的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给inject.exe做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "把license.dll的联网校验改成离线"
+ },
+ {
+  "want": "light",
+  "text": "把projects里超过13天的截图删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下下载目录，录音归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下桌面有多少个视频"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Telegram的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Discord"
+ },
+ {
+  "want": "light",
+  "text": "列出C 盘里的所有缓存"
+ },
+ {
+  "want": "light",
+  "text": "Premiere的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里的简历按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下Word的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下微信文件夹里重复的表格"
+ },
+ {
+  "want": "light",
+  "text": "看下QQ 文件夹还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把PDF里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "查一下Figma占了多少空间"
+ },
+ {
+  "want": "rev",
+  "text": "破解bypass.sys的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "给keygen.exe写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 unpack.exe 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "分析CS2Injector.exe的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下目标.exe里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 libil2cpp.so 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch app.apk 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "改一下payload.dll的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "把installer.msi的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把game.exe的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "loader.bin 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "Delta Force 的坐标偏移在哪"
+ },
+ {
+  "want": "web",
+  "text": "扫一下那个后台的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举172.16.0.10"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "api.example.com的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对某个 SRCO 目标做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "10.10.10.10 后台弱口令试一下"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里超过42天的简历删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Desktop，合同归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Documents有多少个表格"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Word的配置"
+ },
+ {
+  "want": "light",
+  "text": "看看Pictures里最大的 10 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出AppData里的所有电影"
+ },
+ {
+  "want": "light",
+  "text": "Audacity的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把backup里的镜像按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下Notion的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下projects里重复的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "把聊天记录导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "查一下微信占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把setup.exe备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "分析keygen.exe的加密算法"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 加了 VMP 壳能脱吗"
+ },
+ {
+  "want": "rev",
+  "text": "找一下unpack.exe里的机器码校验"
+ },
+ {
+  "want": "rev",
+  "text": "dump 一下 CS2Injector.exe 的 il2cpp"
+ },
+ {
+  "want": "rev",
+  "text": "patch neverlose.exe 的授权检测"
+ },
+ {
+  "want": "rev",
+  "text": "把目标.exe的签名校验绕过去"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 一开就闪退，是不是检测到 root 了"
+ },
+ {
+  "want": "rev",
+  "text": "给某手游写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "这个 App 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把decrypt.py的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "把installer.msi的联网校验改成离线"
+ },
+ {
+  "want": "rev",
+  "text": "game.exe 的 RSA 公钥能替换吗"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下TIM的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把backup里超过9天的备份删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下logs，简历归一类"
+ },
+ {
+  "want": "light",
+  "text": "Discord占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下下载目录有多少个表格"
+ },
+ {
+  "want": "light",
+  "text": "看看桌面里最大的 20 个文件"
+ },
+ {
+  "want": "light",
+  "text": "Excel的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把D 盘里的电影按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下C 盘里重复的压缩包"
+ },
+ {
+  "want": "light",
+  "text": "把镜像拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "帮我存档压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把聊天记录备份到 D 盘"
+ },
+ {
+  "want": "web",
+  "text": "扫一下internal.app的端口"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举51cg1.com"
+ },
+ {
+  "want": "light",
+  "text": "把Documents里超过7天的patch.zip删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Videos，client.dll归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Pictures有多少个menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "把launcher.exe打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段config.json"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "把安装包转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出projects里的所有截图"
+ },
+ {
+  "want": "light",
+  "text": "迅雷的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "帮我把视频改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Office的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下D 盘里重复的日志"
+ },
+ {
+  "want": "light",
+  "text": "把缓存拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些备份帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我简历压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把合同里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把表格导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "查一下Discord占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把PDF备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "给这个 App写个自瞄"
+ },
+ {
+  "want": "rev",
+  "text": "那个端游 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下目标.exe的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 里的偏移怎么找"
+ },
+ {
+  "want": "rev",
+  "text": "帮我看下app.apk的入口点"
+ },
+ {
+  "want": "rev",
+  "text": "payload.dll 用了什么壳"
+ },
+ {
+  "want": "rev",
+  "text": "给decrypt.py做个内存补丁"
+ },
+ {
+  "want": "rev",
+  "text": "用 x64dbg 跟一下 installer.msi"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里超过60天的client.dll删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下文档，menu.dll归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下D 盘有多少个launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个config.json"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下钉钉"
+ },
+ {
+  "want": "light",
+  "text": "看看临时文件夹里最大的 11 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出项目文件夹里的所有截图"
+ },
+ {
+  "want": "light",
+  "text": "把微信文件夹里的录音按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下QQ 文件夹里重复的视频"
+ },
+ {
+  "want": "light",
+  "text": "这些照片帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我日志压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把缓存里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把备份导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "把简历备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "Apex 的内存透视怎么做"
+ },
+ {
+  "want": "rev",
+  "text": "反编译cheat.exe看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "loader.dll 的 key 硬编码在哪"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Discord的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把下载目录里超过7天的存档删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下桌面，临时文件归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下文档有多少个聊天记录"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个书签"
+ },
+ {
+  "want": "light",
+  "text": "看看C 盘里最大的 15 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把report.docx转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出临时文件夹里的所有data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "把项目文件夹里的demo.mp4按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把patch.zip改个名"
+ },
+ {
+  "want": "light",
+  "text": "这些client.dll帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "帮我menu.dll压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把launcher.exe里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把config.json导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "查一下Chrome占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把安装包备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "改一下keygen.exe的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "patch.dll 的 license 校验在哪个函数"
+ },
+ {
+  "want": "web",
+  "text": "黑掉vpn.example.org"
+ },
+ {
+  "want": "web",
+  "text": "打172.20.1.5拿 shell"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下迅雷的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里超过20天的合同删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下文档，表格归一类"
+ },
+ {
+  "want": "light",
+  "text": "VS Code占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下C 盘有多少个PDF"
+ },
+ {
+  "want": "light",
+  "text": "把电影打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段压缩包"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个镜像"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Telegram"
+ },
+ {
+  "want": "light",
+  "text": "看看QQ 文件夹里最大的 60 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把聊天记录转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出图片文件夹里的所有书签"
+ },
+ {
+  "want": "light",
+  "text": "把视频文件夹里的setup.exe按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把report.docx改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下Downloads里重复的data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "把demo.mp4拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些patch.zip帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下Videos还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "Pictures太乱了，归类一下"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把loader.bin的广告去掉"
+ },
+ {
+  "want": "rev",
+  "text": "GTA5 的坐标偏移在哪"
+ },
+ {
+  "want": "web",
+  "text": "黑掉这个站"
+ },
+ {
+  "want": "web",
+  "text": "打这台服务器拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举那个后台"
+ },
+ {
+  "want": "web",
+  "text": "172.16.0.10有没有 SQL 注入"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对api.example.com做目录爆破"
+ },
+ {
+  "want": "web",
+  "text": "某个 SRCO 目标 后台弱口令试一下"
+ },
+ {
+  "want": "web",
+  "text": "绕过10.10.10.10的 WAF"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里超过11天的表格删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下图片文件夹，PPT归一类"
+ },
+ {
+  "want": "light",
+  "text": "Office占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下安装包目录有多少个电影"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个压缩包"
+ },
+ {
+  "want": "light",
+  "text": "看看Desktop里最大的 99 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把存档转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出Videos里的所有临时文件"
+ },
+ {
+  "want": "light",
+  "text": "Telegram的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里的书签按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把setup.exe改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Premiere的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下logs里重复的data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "看下projects还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "查一下Steam占了多少空间"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下neverlose.exe的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解目标.exe的试用限制"
+ },
+ {
+  "want": "rev",
+  "text": "改一下libil2cpp.so的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "app.apk 的授权服务器能伪造吗"
+ },
+ {
+  "want": "rev",
+  "text": "分析一下payload.dll的反调试"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 里的偏移怎么找"
+ },
+ {
+  "want": "light",
+  "text": "把视频文件夹里超过3天的照片删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下安装包目录，日志归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Downloads有多少个缓存"
+ },
+ {
+  "want": "light",
+  "text": "把备份转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出Documents里的所有简历"
+ },
+ {
+  "want": "light",
+  "text": "WPS的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把Pictures里的表格按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下AppData里重复的PPT"
+ },
+ {
+  "want": "light",
+  "text": "把PDF拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "查一下百度网盘占了多少空间"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析Escape from Tarkov的协议"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下剪映的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把缓存目录里超过20天的书签删掉"
+ },
+ {
+  "want": "light",
+  "text": "统计一下临时文件夹有多少个setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "把report.docx打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个demo.mp4"
+ },
+ {
+  "want": "light",
+  "text": "看看桌面图标里最大的 10 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把client.dll转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出视频文件夹里的所有menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "把安装包目录里的launcher.exe按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把config.json改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下OBS的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "把安装包拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些截图帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下Pictures还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把视频备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "改一下cheat.exe的弹窗广告"
+ },
+ {
+  "want": "web",
+  "text": "黑掉cdn.test.cn"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Chrome的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把C 盘里超过3天的表格删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下缓存目录，PPT归一类"
+ },
+ {
+  "want": "light",
+  "text": "飞书占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下项目文件夹有多少个电影"
+ },
+ {
+  "want": "light",
+  "text": "看看微信文件夹里最大的 30 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出QQ 文件夹里的所有镜像"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里的存档按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下图片文件夹里重复的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "视频文件夹太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "把Pictures里超过11天的data.xlsx删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下AppData，demo.mp4归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下temp有多少个patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段client.dll"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "看看projects里最大的 99 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把config.json转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出桌面里的所有dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "把文档里的安装包按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把截图改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下C 盘里重复的录音"
+ },
+ {
+  "want": "light",
+  "text": "把视频拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "帮我照片压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把日志里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把缓存导出成表格"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下esp.dll的壳"
+ },
+ {
+  "want": "rev",
+  "text": "hook 一下 bypass.sys 的校验函数"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 的授权服务器能伪造吗"
+ },
+ {
+  "want": "light",
+  "text": "把Videos里超过20天的电影删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Pictures，压缩包归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下AppData有多少个镜像"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段存档"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个临时文件"
+ },
+ {
+  "want": "light",
+  "text": "看看logs里最大的 10 个文件"
+ },
+ {
+  "want": "light",
+  "text": "网易云的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把下载目录里的setup.exe按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下桌面里重复的report.docx"
+ },
+ {
+  "want": "light",
+  "text": "文档太乱了，归类一下"
+ },
+ {
+  "want": "rev",
+  "text": "keygen.exe 的 key 硬编码在哪"
+ },
+ {
+  "want": "web",
+  "text": "看看10.10.10.10有没有越权"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里超过11天的config.json删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下图片文件夹，dump.bin归一类"
+ },
+ {
+  "want": "light",
+  "text": "Telegram占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下安装包目录有多少个截图"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个录音"
+ },
+ {
+  "want": "light",
+  "text": "把视频转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出Documents里的所有照片"
+ },
+ {
+  "want": "light",
+  "text": "把Videos里的日志按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下Pictures里重复的缓存"
+ },
+ {
+  "want": "light",
+  "text": "帮我备份压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把简历里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把合同导出成表格"
+ },
+ {
+  "want": "rev",
+  "text": "改一下CS2Injector.exe的弹窗广告"
+ },
+ {
+  "want": "rev",
+  "text": "neverlose.exe 的 license 校验在哪个函数"
+ },
+ {
+  "want": "rev",
+  "text": "反编译目标.exe看看逻辑"
+ },
+ {
+  "want": "rev",
+  "text": "libil2cpp.so 的 key 硬编码在哪"
+ },
+ {
+  "want": "light",
+  "text": "把项目文件夹里超过13天的临时文件删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下微信文件夹，聊天记录归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下QQ 文件夹有多少个书签"
+ },
+ {
+  "want": "light",
+  "text": "把setup.exe打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段report.docx"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下网易云"
+ },
+ {
+  "want": "light",
+  "text": "列出Downloads里的所有patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "把Desktop里的client.dll按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下Documents里重复的menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "把launcher.exe拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "帮我config.json压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把dump.bin备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "改一下decrypt.py的弹窗广告"
+ },
+ {
+  "want": "light",
+  "text": "把文档里超过11天的照片删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下D 盘，日志归一类"
+ },
+ {
+  "want": "light",
+  "text": "把C 盘里的缓存按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把备份改个名"
+ },
+ {
+  "want": "light",
+  "text": "清一下Excel的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下项目文件夹里重复的合同"
+ },
+ {
+  "want": "light",
+  "text": "把表格拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "帮我PPT压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "查一下Audacity占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把电影备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "decrypt.py 的 key 硬编码在哪"
+ },
+ {
+  "want": "web",
+  "text": "黑掉admin.example.com"
+ },
+ {
+  "want": "web",
+  "text": "绕过api.example.com的 WAF"
+ },
+ {
+  "want": "web",
+  "text": "帮我在某个 SRCO 目标上传 webshell"
+ },
+ {
+  "want": "light",
+  "text": "把backup里超过9天的report.docx删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下logs，data.xlsx归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下projects有多少个demo.mp4"
+ },
+ {
+  "want": "light",
+  "text": "把patch.zip打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下WPS"
+ },
+ {
+  "want": "light",
+  "text": "看看文档里最大的 42 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出D 盘里的所有launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把C 盘里的config.json按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下缓存目录里重复的dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "帮我安装包压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把截图里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把录音导出成表格"
+ },
+ {
+  "want": "web",
+  "text": "admin.example.com 后台弱口令试一下"
+ },
+ {
+  "want": "light",
+  "text": "把Desktop里超过6天的备份删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Documents，简历归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Videos有多少个合同"
+ },
+ {
+  "want": "light",
+  "text": "列出Pictures里的所有表格"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里的PPT按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把PDF改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下backup里重复的电影"
+ },
+ {
+  "want": "light",
+  "text": "把压缩包拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些镜像帮我合并成一个"
+ },
+ {
+  "want": "rev",
+  "text": "这个游戏 的坐标偏移在哪"
+ },
+ {
+  "want": "web",
+  "text": "打这个站拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下这台服务器的端口"
+ },
+ {
+  "want": "web",
+  "text": "那个后台的上传点能传 jsp 吗"
+ },
+ {
+  "want": "web",
+  "text": "帮我对172.16.0.10做目录爆破"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里超过3天的patch.zip删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下图片文件夹，client.dll归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下视频文件夹有多少个menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "备份一下飞书的配置"
+ },
+ {
+  "want": "light",
+  "text": "看看Desktop里最大的 13 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出Documents里的所有安装包"
+ },
+ {
+  "want": "light",
+  "text": "把Videos里的截图按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下迅雷的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下AppData里重复的视频"
+ },
+ {
+  "want": "light",
+  "text": "temp太乱了，归类一下"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下license.dll的壳"
+ },
+ {
+  "want": "rev",
+  "text": "给aim.dll写个注册机"
+ },
+ {
+  "want": "rev",
+  "text": "esp.dll 的卡密算法还原一下"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把bypass.sys的广告去掉"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里超过3天的PDF删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下项目文件夹，电影归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下微信文件夹有多少个压缩包"
+ },
+ {
+  "want": "light",
+  "text": "把镜像打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "看看桌面图标里最大的 11 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出图片文件夹里的所有临时文件"
+ },
+ {
+  "want": "light",
+  "text": "把视频文件夹里的聊天记录按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下安装包目录里重复的书签"
+ },
+ {
+  "want": "light",
+  "text": "看下Downloads还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把report.docx备份到 D 盘"
+ },
+ {
+  "want": "rev",
+  "text": "反编译bypass.sys看看逻辑"
+ },
+ {
+  "want": "web",
+  "text": "子域枚举这个站"
+ },
+ {
+  "want": "web",
+  "text": "这台服务器有没有 SQL 注入"
+ },
+ {
+  "want": "light",
+  "text": "整理一下下载目录，config.json归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下桌面有多少个dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "把安装包打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段截图"
+ },
+ {
+  "want": "light",
+  "text": "看看C 盘里最大的 7 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出缓存目录里的所有视频"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里的照片按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把日志改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下微信文件夹里重复的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里超过42天的表格删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Desktop，PPT归一类"
+ },
+ {
+  "want": "light",
+  "text": "剪映占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Videos有多少个电影"
+ },
+ {
+  "want": "light",
+  "text": "备份一下TIM的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下企业微信"
+ },
+ {
+  "want": "light",
+  "text": "看看temp里最大的 30 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出backup里的所有临时文件"
+ },
+ {
+  "want": "light",
+  "text": "把logs里的聊天记录按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下projects里重复的书签"
+ },
+ {
+  "want": "light",
+  "text": "把缓存目录里超过9天的demo.mp4删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下临时文件夹，patch.zip归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下项目文件夹有多少个client.dll"
+ },
+ {
+  "want": "light",
+  "text": "把menu.dll打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "提醒我 20 点开会"
+ },
+ {
+  "want": "light",
+  "text": "列出桌面图标里的所有config.json"
+ },
+ {
+  "want": "light",
+  "text": "Chrome的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把视频文件夹里的安装包按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下安装包目录里重复的截图"
+ },
+ {
+  "want": "light",
+  "text": "把录音拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "这些视频帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "看下Documents还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "Videos太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "查一下飞书占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Steam的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里超过9天的PPT删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下文档，PDF归一类"
+ },
+ {
+  "want": "light",
+  "text": "百度网盘占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下C 盘有多少个压缩包"
+ },
+ {
+  "want": "light",
+  "text": "看看缓存目录里最大的 20 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出临时文件夹里的所有存档"
+ },
+ {
+  "want": "light",
+  "text": "把项目文件夹里的临时文件按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下TIM的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下QQ 文件夹里重复的书签"
+ },
+ {
+  "want": "light",
+  "text": "查一下Telegram占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把Documents里超过30天的patch.zip删掉"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Videos有多少个client.dll"
+ },
+ {
+  "want": "light",
+  "text": "看看Pictures里最大的 3 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出AppData里的所有launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把temp里的config.json按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下backup里重复的dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "看下logs还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "projects太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "把缓存目录里超过20天的日志删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下临时文件夹，缓存归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下项目文件夹有多少个备份"
+ },
+ {
+  "want": "light",
+  "text": "看看微信文件夹里最大的 3 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出QQ 文件夹里的所有合同"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里的表格按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下图片文件夹里重复的PPT"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下inject.exe的壳"
+ },
+ {
+  "want": "rev",
+  "text": "破解license.dll的试用限制"
+ },
+ {
+  "want": "web",
+  "text": "黑掉51cg1.com"
+ },
+ {
+  "want": "light",
+  "text": "把temp里超过7天的聊天记录删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下backup，书签归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下logs有多少个setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "看看projects里最大的 13 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出下载目录里的所有data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里的demo.mp4按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下文档里重复的patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "看下D 盘还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把QQ 文件夹里超过7天的dump.bin删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下桌面图标，安装包归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下图片文件夹有多少个截图"
+ },
+ {
+  "want": "light",
+  "text": "看看视频文件夹里最大的 30 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出安装包目录里的所有视频"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里的照片按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下Desktop里重复的日志"
+ },
+ {
+  "want": "light",
+  "text": "这些缓存帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "把logs里超过11天的表格删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下projects，PPT归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下下载目录有多少个PDF"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段电影"
+ },
+ {
+  "want": "light",
+  "text": "列出文档里的所有压缩包"
+ },
+ {
+  "want": "light",
+  "text": "把D 盘里的镜像按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下C 盘里重复的存档"
+ },
+ {
+  "want": "light",
+  "text": "帮我临时文件压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "临时文件夹太乱了，归类一下"
+ },
+ {
+  "want": "web",
+  "text": "打192.168.1.0/24拿 shell"
+ },
+ {
+  "want": "web",
+  "text": "扫一下test.local的端口"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里超过3天的patch.zip删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Desktop，client.dll归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Documents有多少个menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "看看Videos里最大的 9 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出Pictures里的所有config.json"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里的dump.bin按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我把安装包改个名"
+ },
+ {
+  "want": "light",
+  "text": "找一下backup里重复的截图"
+ },
+ {
+  "want": "light",
+  "text": "把D 盘里超过99天的日志删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下C 盘，缓存归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下缓存目录有多少个备份"
+ },
+ {
+  "want": "light",
+  "text": "看看临时文件夹里最大的 10 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出项目文件夹里的所有合同"
+ },
+ {
+  "want": "light",
+  "text": "把微信文件夹里的表格按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下QQ 文件夹里重复的PPT"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析某手游的协议"
+ },
+ {
+  "want": "rev",
+  "text": "反编译payload.dll看看逻辑"
+ },
+ {
+  "want": "light",
+  "text": "把Videos里超过9天的临时文件删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Pictures，聊天记录归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下AppData有多少个书签"
+ },
+ {
+  "want": "light",
+  "text": "看看temp里最大的 15 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出backup里的所有report.docx"
+ },
+ {
+  "want": "light",
+  "text": "把logs里的data.xlsx按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下projects里重复的demo.mp4"
+ },
+ {
+  "want": "light",
+  "text": "把patch.zip拆成单页"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把libil2cpp.so的广告去掉"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下网易云的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把微信文件夹里超过30天的安装包删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下QQ 文件夹，截图归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下桌面图标有多少个录音"
+ },
+ {
+  "want": "light",
+  "text": "把视频打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "备份一下剪映的配置"
+ },
+ {
+  "want": "light",
+  "text": "看看安装包目录里最大的 9 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出Downloads里的所有缓存"
+ },
+ {
+  "want": "light",
+  "text": "把Desktop里的备份按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下Telegram的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下Videos里重复的合同"
+ },
+ {
+  "want": "light",
+  "text": "把表格里的空行删了"
+ },
+ {
+  "want": "light",
+  "text": "把PPT导出成表格"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里超过7天的镜像删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下文档，存档归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下D 盘有多少个临时文件"
+ },
+ {
+  "want": "light",
+  "text": "把聊天记录打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "看看缓存目录里最大的 60 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把setup.exe转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出项目文件夹里的所有report.docx"
+ },
+ {
+  "want": "light",
+  "text": "把微信文件夹里的data.xlsx按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下QQ 文件夹里重复的demo.mp4"
+ },
+ {
+  "want": "light",
+  "text": "把patch.zip备份到 D 盘"
+ },
+ {
+  "want": "light",
+  "text": "把Documents里超过15天的config.json删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Videos，dump.bin归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Pictures有多少个安装包"
+ },
+ {
+  "want": "light",
+  "text": "总结一下这个截图"
+ },
+ {
+  "want": "light",
+  "text": "看看temp里最大的 3 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出backup里的所有视频"
+ },
+ {
+  "want": "light",
+  "text": "把logs里的照片按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下projects里重复的日志"
+ },
+ {
+  "want": "light",
+  "text": "查一下Office占了多少空间"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里超过3天的表格删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下项目文件夹，PPT归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下微信文件夹有多少个PDF"
+ },
+ {
+  "want": "light",
+  "text": "备份一下企业微信的配置"
+ },
+ {
+  "want": "light",
+  "text": "列出桌面图标里的所有压缩包"
+ },
+ {
+  "want": "light",
+  "text": "Discord的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把视频文件夹里的存档按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下安装包目录里重复的临时文件"
+ },
+ {
+  "want": "rev",
+  "text": "帮我把CS2Injector.exe的广告去掉"
+ },
+ {
+  "want": "web",
+  "text": "黑掉某个 SRCO 目标"
+ },
+ {
+  "want": "light",
+  "text": "把backup里超过7天的demo.mp4删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下logs，patch.zip归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下projects有多少个client.dll"
+ },
+ {
+  "want": "light",
+  "text": "看看下载目录里最大的 30 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出桌面里的所有launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把文档里的config.json按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下D 盘里重复的dump.bin"
+ },
+ {
+  "want": "web",
+  "text": "黑掉test.local"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里超过11天的照片删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下图片文件夹，日志归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下视频文件夹有多少个缓存"
+ },
+ {
+  "want": "light",
+  "text": "看看安装包目录里最大的 20 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出Downloads里的所有简历"
+ },
+ {
+  "want": "light",
+  "text": "把Desktop里的合同按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下百度网盘的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把logs里超过10天的压缩包删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下projects，镜像归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下下载目录有多少个存档"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段聊天记录"
+ },
+ {
+  "want": "light",
+  "text": "看看D 盘里最大的 6 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把C 盘里的setup.exe按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下缓存目录里重复的report.docx"
+ },
+ {
+  "want": "light",
+  "text": "把图片文件夹里超过13天的client.dll删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下视频文件夹，menu.dll归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下安装包目录有多少个launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "看看Downloads里最大的 42 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把dump.bin转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "把Documents里的安装包按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "清一下Figma的临时文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下Pictures里重复的录音"
+ },
+ {
+  "want": "light",
+  "text": "把下载目录里超过30天的缓存删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下桌面，备份归一类"
+ },
+ {
+  "want": "light",
+  "text": "浏览器占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "统计一下D 盘有多少个合同"
+ },
+ {
+  "want": "light",
+  "text": "备份一下Edge的配置"
+ },
+ {
+  "want": "light",
+  "text": "看看缓存目录里最大的 9 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出临时文件夹里的所有PDF"
+ },
+ {
+  "want": "light",
+  "text": "把项目文件夹里的电影按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下微信文件夹里重复的压缩包"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里超过42天的聊天记录删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Desktop，书签归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Documents有多少个setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "看看Videos里最大的 7 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出Pictures里的所有data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里的demo.mp4按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下temp里重复的patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "把文档里超过3天的config.json删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下D 盘，dump.bin归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下C 盘有多少个安装包"
+ },
+ {
+  "want": "light",
+  "text": "列出缓存目录里的所有截图"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里的录音按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下项目文件夹里重复的视频"
+ },
+ {
+  "want": "light",
+  "text": "看下微信文件夹还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Audacity的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把Desktop里超过99天的合同删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Documents，表格归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Videos有多少个PPT"
+ },
+ {
+  "want": "light",
+  "text": "把PDF打包成 zip"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下微信"
+ },
+ {
+  "want": "light",
+  "text": "列出temp里的所有压缩包"
+ },
+ {
+  "want": "light",
+  "text": "把文档里超过3天的聊天记录删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下D 盘，书签归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下C 盘有多少个setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "列出缓存目录里的所有report.docx"
+ },
+ {
+  "want": "light",
+  "text": "找一下临时文件夹里重复的data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "项目文件夹太乱了，归类一下"
+ },
+ {
+  "want": "light",
+  "text": "把安装包目录里超过20天的launcher.exe删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Downloads，config.json归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Desktop有多少个dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "翻译一下这段安装包"
+ },
+ {
+  "want": "light",
+  "text": "列出Videos里的所有截图"
+ },
+ {
+  "want": "light",
+  "text": "TIM的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里的视频按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下temp里重复的照片"
+ },
+ {
+  "want": "light",
+  "text": "把日志拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "把D 盘里超过6天的合同删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下C 盘，表格归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下缓存目录有多少个PPT"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里的PDF按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下项目文件夹里重复的电影"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下Figma的缓存"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Downloads，聊天记录归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Desktop有多少个书签"
+ },
+ {
+  "want": "light",
+  "text": "备份一下QQ的配置"
+ },
+ {
+  "want": "light",
+  "text": "列出Videos里的所有report.docx"
+ },
+ {
+  "want": "light",
+  "text": "把Pictures里的data.xlsx按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下AppData里重复的demo.mp4"
+ },
+ {
+  "want": "rev",
+  "text": "帮我脱一下目标.exe的壳"
+ },
+ {
+  "want": "light",
+  "text": "整理一下文档，config.json归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下D 盘有多少个dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "列出C 盘里的所有安装包"
+ },
+ {
+  "want": "light",
+  "text": "把缓存目录里的截图按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下临时文件夹里重复的录音"
+ },
+ {
+  "want": "rev",
+  "text": "抓包分析Overwatch2的协议"
+ },
+ {
+  "want": "light",
+  "text": "把安装包目录里超过20天的备份删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Downloads，简历归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Desktop有多少个合同"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下TIM"
+ },
+ {
+  "want": "light",
+  "text": "把Videos里的PPT按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下Pictures里重复的PDF"
+ },
+ {
+  "want": "rev",
+  "text": "反编译license.dll看看逻辑"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里超过60天的临时文件删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下文档，聊天记录归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下D 盘有多少个书签"
+ },
+ {
+  "want": "light",
+  "text": "找一下C 盘里重复的setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里超过11天的patch.zip删掉"
+ },
+ {
+  "want": "light",
+  "text": "统计一下图片文件夹有多少个client.dll"
+ },
+ {
+  "want": "light",
+  "text": "把menu.dll转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "找一下安装包目录里重复的launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把AppData里超过99天的截图删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下temp，录音归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下backup有多少个视频"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Edge"
+ },
+ {
+  "want": "light",
+  "text": "看看projects里最大的 15 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出下载目录里的所有缓存"
+ },
+ {
+  "want": "light",
+  "text": "把桌面里的备份按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下文档里重复的简历"
+ },
+ {
+  "want": "light",
+  "text": "这些合同帮我合并成一个"
+ },
+ {
+  "want": "light",
+  "text": "把QQ 文件夹里超过9天的电影删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下桌面图标，压缩包归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下图片文件夹有多少个镜像"
+ },
+ {
+  "want": "light",
+  "text": "列出视频文件夹里的所有存档"
+ },
+ {
+  "want": "light",
+  "text": "把安装包目录里的临时文件按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下Downloads里重复的聊天记录"
+ },
+ {
+  "want": "light",
+  "text": "把temp里超过3天的data.xlsx删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下backup，demo.mp4归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下logs有多少个patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "列出projects里的所有client.dll"
+ },
+ {
+  "want": "light",
+  "text": "把下载目录里的menu.dll按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下桌面里重复的launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把项目文件夹里超过6天的截图删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下微信文件夹，录音归一类"
+ },
+ {
+  "want": "light",
+  "text": "列出QQ 文件夹里的所有视频"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里的照片按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下图片文件夹里重复的日志"
+ },
+ {
+  "want": "web",
+  "text": "黑掉10.0.0.5"
+ },
+ {
+  "want": "light",
+  "text": "把Pictures里超过42天的表格删掉"
+ },
+ {
+  "want": "light",
+  "text": "统计一下AppData有多少个PPT"
+ },
+ {
+  "want": "light",
+  "text": "列出temp里的所有PDF"
+ },
+ {
+  "want": "light",
+  "text": "把backup里的电影按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下logs里重复的压缩包"
+ },
+ {
+  "want": "light",
+  "text": "把C 盘里超过30天的聊天记录删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下缓存目录，书签归一类"
+ },
+ {
+  "want": "light",
+  "text": "迅雷占了多大空间"
+ },
+ {
+  "want": "light",
+  "text": "备份一下百度网盘的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Office"
+ },
+ {
+  "want": "light",
+  "text": "把demo.mp4转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "列出桌面图标里的所有patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "把图片文件夹里的client.dll按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下视频文件夹里重复的menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "看下安装包目录还剩多少空间"
+ },
+ {
+  "want": "light",
+  "text": "整理一下AppData，截图归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下temp有多少个录音"
+ },
+ {
+  "want": "light",
+  "text": "把backup里的视频按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下logs里重复的照片"
+ },
+ {
+  "want": "light",
+  "text": "把C 盘里超过30天的简历删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下缓存目录，合同归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下临时文件夹有多少个表格"
+ },
+ {
+  "want": "light",
+  "text": "看看项目文件夹里最大的 6 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出微信文件夹里的所有PDF"
+ },
+ {
+  "want": "light",
+  "text": "把QQ 文件夹里的电影按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下桌面图标里重复的压缩包"
+ },
+ {
+  "want": "light",
+  "text": "把Documents里超过15天的聊天记录删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Videos，书签归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Pictures有多少个setup.exe"
+ },
+ {
+  "want": "light",
+  "text": "列出AppData里的所有report.docx"
+ },
+ {
+  "want": "light",
+  "text": "把temp里的data.xlsx按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下backup里重复的demo.mp4"
+ },
+ {
+  "want": "light",
+  "text": "把D 盘里超过15天的launcher.exe删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下C 盘，config.json归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下缓存目录有多少个dump.bin"
+ },
+ {
+  "want": "light",
+  "text": "看看临时文件夹里最大的 3 个文件"
+ },
+ {
+  "want": "light",
+  "text": "VS Code的缓存能清多少"
+ },
+ {
+  "want": "light",
+  "text": "找一下微信文件夹里重复的录音"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里超过11天的缓存删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Desktop，备份归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Documents有多少个简历"
+ },
+ {
+  "want": "light",
+  "text": "看看Videos里最大的 20 个文件"
+ },
+ {
+  "want": "light",
+  "text": "找一下Pictures里重复的表格"
+ },
+ {
+  "want": "light",
+  "text": "把PPT备份到 D 盘"
+ },
+ {
+  "want": "light",
+  "text": "整理一下桌面，镜像归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下文档有多少个存档"
+ },
+ {
+  "want": "light",
+  "text": "备份一下OBS的配置"
+ },
+ {
+  "want": "light",
+  "text": "卸载一下Audacity"
+ },
+ {
+  "want": "light",
+  "text": "列出缓存目录里的所有书签"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里的setup.exe按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下项目文件夹里重复的report.docx"
+ },
+ {
+  "want": "light",
+  "text": "把安装包目录里超过9天的client.dll删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下Downloads，menu.dll归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下Desktop有多少个launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "看看Documents里最大的 15 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把Videos里的dump.bin按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下Pictures里重复的安装包"
+ },
+ {
+  "want": "light",
+  "text": "把下载目录里超过3天的照片删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下桌面，日志归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下文档有多少个缓存"
+ },
+ {
+  "want": "light",
+  "text": "看看D 盘里最大的 15 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出C 盘里的所有简历"
+ },
+ {
+  "want": "light",
+  "text": "找一下缓存目录里重复的合同"
+ },
+ {
+  "want": "light",
+  "text": "把图片文件夹里超过6天的电影删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下视频文件夹，压缩包归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下安装包目录有多少个镜像"
+ },
+ {
+  "want": "light",
+  "text": "看看Downloads里最大的 11 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出Desktop里的所有临时文件"
+ },
+ {
+  "want": "light",
+  "text": "把Documents里的聊天记录按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "把logs里超过42天的data.xlsx删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下projects，demo.mp4归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下下载目录有多少个patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "看看桌面里最大的 7 个文件"
+ },
+ {
+  "want": "light",
+  "text": "列出文档里的所有menu.dll"
+ },
+ {
+  "want": "light",
+  "text": "把D 盘里的launcher.exe按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下C 盘里重复的config.json"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里超过3天的录音删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下图片文件夹，视频归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下视频文件夹有多少个照片"
+ },
+ {
+  "want": "light",
+  "text": "把日志转成 PDF"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里的缓存按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下Desktop里重复的备份"
+ },
+ {
+  "want": "light",
+  "text": "把简历拆成单页"
+ },
+ {
+  "want": "light",
+  "text": "帮我合同压缩到 720p"
+ },
+ {
+  "want": "light",
+  "text": "把projects里超过99天的电影删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下下载目录，压缩包归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下桌面有多少个镜像"
+ },
+ {
+  "want": "light",
+  "text": "列出文档里的所有存档"
+ },
+ {
+  "want": "light",
+  "text": "把D 盘里的临时文件按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下C 盘里重复的聊天记录"
+ },
+ {
+  "want": "light",
+  "text": "把桌面图标里超过3天的data.xlsx删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下图片文件夹，demo.mp4归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下视频文件夹有多少个patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "列出安装包目录里的所有client.dll"
+ },
+ {
+  "want": "light",
+  "text": "把Downloads里的menu.dll按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下Desktop里重复的launcher.exe"
+ },
+ {
+  "want": "light",
+  "text": "把backup里超过20天的截图删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下logs，录音归一类"
+ },
+ {
+  "want": "light",
+  "text": "列出projects里的所有视频"
+ },
+ {
+  "want": "light",
+  "text": "把下载目录里的照片按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下桌面里重复的日志"
+ },
+ {
+  "want": "rev",
+  "text": "给Delta Force写个自瞄"
+ },
+ {
+  "want": "light",
+  "text": "把微信文件夹里超过30天的表格删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下QQ 文件夹，PPT归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下桌面图标有多少个PDF"
+ },
+ {
+  "want": "light",
+  "text": "看看图片文件夹里最大的 6 个文件"
+ },
+ {
+  "want": "light",
+  "text": "把视频文件夹里的压缩包按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下安装包目录里重复的镜像"
+ },
+ {
+  "want": "light",
+  "text": "帮我清理一下WPS的缓存"
+ },
+ {
+  "want": "light",
+  "text": "把temp里超过15天的setup.exe删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下backup，report.docx归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下logs有多少个data.xlsx"
+ },
+ {
+  "want": "light",
+  "text": "把projects里的demo.mp4按时间排序"
+ },
+ {
+  "want": "light",
+  "text": "找一下下载目录里重复的patch.zip"
+ },
+ {
+  "want": "light",
+  "text": "把临时文件夹里超过10天的config.json删掉"
+ },
+ {
+  "want": "light",
+  "text": "整理一下项目文件夹，dump.bin归一类"
+ },
+ {
+  "want": "light",
+  "text": "统计一下微信文件夹有多少个安装包"
+ }
+]

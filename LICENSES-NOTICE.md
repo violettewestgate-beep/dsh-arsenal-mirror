@@ -21,3 +21,48 @@
 - `toolkit-src/`：内含 mubeng / gau / interactsh / naabu / curl-impersonate 五个源码快照，各自许可详见 `vendor/toolkit-src/MANIFEST.json` 与各子目录 `LICENSE`。
 
 工具二进制（`mirror-index.json` 的 `assets` 与 `mcp`）版权归各自上游项目所有，按上游各自许可证分发。
+
+
+---
+
+## 2026-12-31 Release toolkit-mirror 新增源码归档（25 项）
+
+本批源码归档统一上传至公开库 `violettewestgate-beep/dsh-arsenal-mirror` 的 Release `toolkit-mirror`（`.tar.gz` 隔离分发，避免 `git clone` 触发 Windows Defender 隔离并控制 git 仓体积），并在 `SOURCE-MANIFEST.json` 的 `release_archives` 下逐项登记 `asset` / `bytes` / `sha256` / `files` / `commit_full` / `path_after_extract`。
+
+各归档顶层均为单一目录 `path_after_extract`（同仓库多版本归档使用带 tag/短 sha 后缀的独立顶层目录，解压到同一父目录互不覆盖）。**源码内容上游原样保留（仅去掉 `.git` 目录）**：含 payload / webshell / 内存马 / PoC 的归档仅作离线隔离研究样本，严禁在未授权环境或宿主机直接运行其安装、构建与攻击脚本。各归档适用其自身许可证，互不覆盖。
+
+| 归档资产 | 上游仓库与 pin commit | 许可证 | 说明 |
+|---|---|---|---|
+| `songquanpeng__one-api__8df4a2670b98.tar.gz` | `songquanpeng/one-api` @ `8df4a2670b98266bd287c698243fff327d9748cf` | MIT（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `songquanpeng__one-api__8df4a2670b98` |
+| `redcanaryco__atomic-red-team__a0e3f9bc69fe.tar.gz` | `redcanaryco/atomic-red-team` @ `a0e3f9bc69fed2fd711bd1f1aa87a40c33482fe6` | MIT（`LICENSE.txt`） | **含攻击 payload / 利用代码 / 测试样本**，上游原样隔离分发，须仅在授权隔离靶场/虚拟机研究；解压后顶层目录 `redcanaryco__atomic-red-team` |
+| `datadog__stratus-red-team__2b63bed6d0d9.tar.gz` | `DataDog/stratus-red-team` @ `2b63bed6d0d976b03e5124011ac9d53a9e6ecdf2` | Apache-2.0（`LICENSE`） | **含攻击 payload / 利用代码 / 测试样本**，上游原样隔离分发，须仅在授权隔离靶场/虚拟机研究；解压后顶层目录 `DataDog__stratus-red-team` |
+| `splunk__security_content__f6a6e4210c8d.tar.gz` | `splunk/security_content` @ `f6a6e4210c8d88053c8a3d9c0fcadb25db1213ba` | Apache-2.0（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `splunk__security_content` |
+| `threatdefence__agentic-attack-detections__41c75f4ec09a.tar.gz` | `ThreatDefence/agentic-attack-detections` @ `41c75f4ec09af0c175f1f1d879c3dff3ae0a30da` | MIT（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `ThreatDefence__agentic-attack-detections` |
+| `agent-threat-rule__agent-threat-rules__27980358e987.tar.gz` | `Agent-Threat-Rule/agent-threat-rules` @ `27980358e987c3d90677b29732193326e772c998` | MIT（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `Agent-Threat-Rule__agent-threat-rules` |
+| `nvidia__garak__50a9171fc39d.tar.gz` | `NVIDIA/garak` @ `50a9171fc39d3f7a9d743b256ab91e1ad7a32a2b` | Apache-2.0（`LICENSE`） | **含攻击 payload / 利用代码 / 测试样本**，上游原样隔离分发，须仅在授权隔离靶场/虚拟机研究；解压后顶层目录 `NVIDIA__garak` |
+| `microsoft__pyrit__caddd61024e9.tar.gz` | `microsoft/PyRIT` @ `caddd61024e94b5c9d78928cc80dc7f4ce01f918` | MIT（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `microsoft__PyRIT` |
+| `soxoj__maigret__c1d4ebf82ea8.tar.gz` | `soxoj/maigret` @ `c1d4ebf82ea83fd67864a939944295c121042a15` | MIT（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `soxoj__maigret` |
+| `swisskyrepo__payloadsallthethings__312b98eca820.tar.gz` | `swisskyrepo/PayloadsAllTheThings` @ `312b98eca820b031c679500d85619321c10f7bf5` | MIT（`LICENSE`） | **含攻击 payload / 利用代码 / 测试样本**，上游原样隔离分发，须仅在授权隔离靶场/虚拟机研究；解压后顶层目录 `swisskyrepo__PayloadsAllTheThings` |
+| `appthreat__vulnerability-db__8e88a4c8b3fa.tar.gz` | `AppThreat/vulnerability-db` @ `8e88a4c8b3fa45a486b824f22a1a8a2cc1754d94` | MIT（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `AppThreat__vulnerability-db` |
+| `aboutcode-org__vulnerablecode__1a8b40a19a97.tar.gz` | `aboutcode-org/vulnerablecode` @ `1a8b40a19a9780d611d8475e70a14aa04a45eeae` | Apache-2.0 AND CC-BY-SA-4.0（`apache-2.0.LICENSE`） | `Apache-2.0 AND CC-BY-SA-4.0` 双许可：代码/平台适用 Apache-2.0（`apache-2.0.LICENSE`），数据/部分文档适用 CC-BY-SA-4.0（`cc-by-sa-4.0.LICENSE`，须保留署名并以相同方式共享），保留上游 `NOTICE`；解压后顶层目录 `aboutcode-org__vulnerablecode` |
+| `gitleaks__gitleaks__5f6ec56cfa6f.tar.gz` | `gitleaks/gitleaks` @ `5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c` | MIT（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `gitleaks__gitleaks` |
+| `liamg__traitor__1ab9e42b6110.tar.gz` | `liamg/traitor` @ `1ab9e42b6110820a5678688197d03b0106b49b92` | MIT（`LICENSE`） | **含攻击 payload / 利用代码 / 测试样本**，上游原样隔离分发，须仅在授权隔离靶场/虚拟机研究；解压后顶层目录 `liamg__traitor` |
+| `itm4n__privesccheck__cb5696cb2ffa.tar.gz` | `itm4n/PrivescCheck` @ `cb5696cb2ffa9c90bc2479e52a033c165ce8cda1` | BSD-3-Clause（`LICENSE`） | **含攻击 payload / 利用代码 / 测试样本**，上游原样隔离分发，须仅在授权隔离靶场/虚拟机研究；解压后顶层目录 `itm4n__PrivescCheck` |
+| `projectdiscovery__uncover__dd868f00e55c.tar.gz` | `projectdiscovery/uncover` @ `dd868f00e55ceb7209cac5265a82454891677c9d` | MIT（`LICENSE.md`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `projectdiscovery__uncover` |
+| `sycun__cyberstrikeai__9e5987064e90.tar.gz` | `Sycun/CyberStrikeAI` @ `9e5987064e90cf4a4e9744d24e242dca50e9ce22` | Apache-2.0（`LICENSE`） | 用户点名的 CyberStrikeAI 可信备份 fork（原仓 Ed1s0nZ/CyberStrikeAI 已不可访问），AI 渗透平台源码，含工具集成与 Docker 配置，须在隔离环境构建运行；解压后顶层目录 `Sycun__CyberStrikeAI` |
+| `smile178998__cyberstrikeai__8d23091db904.tar.gz` | `smile178998/CyberStrikeAI` @ `8d23091db90443b434bdfef4915de668c4a357d2` | Apache-2.0（`LICENSE`） | 用户点名的 CyberStrikeAI 可信备份 fork（原仓 Ed1s0nZ/CyberStrikeAI 已不可访问），AI 渗透平台源码，含工具集成与 Docker 配置，须在隔离环境构建运行；解压后顶层目录 `smile178998__CyberStrikeAI` |
+| `zgsfsec__full-chain-sentinel-system__9cf210f8ee35.tar.gz` | `zgsfsec/Full-Chain-Sentinel-System` @ `9cf210f8ee35365565e8f8dcfc568669440d569c` | MIT（`LICENSE`） | **含攻击载荷与内存马生成插件目录（`plugins/java-chains`、`plugins/memshell-party`、`plugins/vshell`），仅作离线隔离研究样本，禁止在工作机直接运行其安装/构建/启动脚本，使用时须隔离虚拟机**；上游原样打包，解压后顶层目录 `zgsfsec__Full-Chain-Sentinel-System` |
+| `google__osv.dev__7590a6c93caa.tar.gz` | `google/osv.dev` @ `7590a6c93caac0b4031db05eaabfd69d13dbeb8b` | Apache-2.0（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），隔离使用勿在工作机直接跑安装脚本；解压后顶层目录 `google__osv.dev` |
+| `songquanpeng__one-api__3915ce9814b8.tar.gz` | `songquanpeng/one-api` @ `3915ce9814b8261a1ab13ed93adec58b463cd75c`，tag/ref `v0.6.10` | MIT（`LICENSE`） | T-037 源码审计漏洞版/历史版对照（tag `v0.6.10`，MIT），解压后顶层目录 `songquanpeng__one-api__v0.6.10` |
+| `songquanpeng__one-api__3f421c4f04c9.tar.gz` | `songquanpeng/one-api` @ `3f421c4f04c9a63b26f5e0be4055989beb16b0b6`，tag/ref `v0.6.11-preview.7` | MIT（`LICENSE`） | T-037 源码审计漏洞版/历史版对照（tag `v0.6.11-preview.7`，MIT），解压后顶层目录 `songquanpeng__one-api__v0.6.11-preview.7` |
+| `lizhipay__acg-faka__4f68b6b2d2ee.tar.gz` | `lizhipay/acg-faka` @ `4f68b6b2d2ee803c09cb94f46fdda894e8eeb83c`，tag/ref `1.1.7` | MIT（`LICENSE`） | 根 `LICENSE` 为 MIT（`MIT License, Copyright (c) 2021 lizhipay`，GitHub API `NOASSERTION` 为自动识别未匹配）；commit 对照用途：1.1.7，解压后顶层目录 `lizhipay__acg-faka__1.1.7` |
+| `lizhipay__acg-faka__88b238414fb0.tar.gz` | `lizhipay/acg-faka` @ `88b238414fb0c8c059f1982e3909d3a82038f120`，tag/ref `1.1.8` | MIT（`LICENSE`） | 根 `LICENSE` 为 MIT（`MIT License, Copyright (c) 2021 lizhipay`，GitHub API `NOASSERTION` 为自动识别未匹配）；commit 对照用途：1.1.8，解压后顶层目录 `lizhipay__acg-faka__1.1.8` |
+| `lizhipay__acg-faka__a1afb5b9984d.tar.gz` | `lizhipay/acg-faka` @ `a1afb5b9984d3d868f1195bcd84ba75f3ad68767` | MIT（`LICENSE`） | 根 `LICENSE` 为 MIT（`MIT License, Copyright (c) 2021 lizhipay`，GitHub API `NOASSERTION` 为自动识别未匹配）；commit 对照用途：基线快照，解压后顶层目录 `lizhipay__acg-faka__a1afb5b9984d` |
+
+### 本批特别许可与隔离提醒
+
+- `aboutcode-org/vulnerablecode`：`Apache-2.0 AND CC-BY-SA-4.0`，同时保留 `NOTICE`、`apache-2.0.LICENSE`、`cc-by-sa-4.0.LICENSE`；涉及 CC-BY-SA-4.0 的数据/文档演绎须保留署名并同方式共享（本归档为上游原样未演绎镜像）。
+- `zgsfsec/Full-Chain-Sentinel-System`：含内存马/攻击插件目录（`plugins/java-chains`、`plugins/memshell-party`、`plugins/vshell`），极易被 EDR/Defender 识别，**严禁在办公或宿主机解压后直接运行其插件生成器与脚本**，仅限离线隔离虚拟机分析。
+- `redcanaryco/atomic-red-team`、`swisskyrepo/PayloadsAllTheThings`、`liamg/traitor`、`itm4n/PrivescCheck` 等：含现成攻击测试命令与利用代码，仅可在明确授权与隔离环境中使用。
+- `lizhipay/acg-faka`：根 `LICENSE` 实测为 `MIT License`（`Copyright (c) 2021 lizhipay`），本批镜像 `1.1.7`（`4f68b6b2…`）、`1.1.8`（`88b23841…`）与基线 commit `a1afb5b9…` 三个精确 pin 供版本差异与源码审计追溯。
+- 明确不镜像（保持只链接/外部调用/仅对比）：`QuantumNous/new-api`（AGPL-3.0，只链接/外部独立进程调用）、`Kxiandaoyan/CyberStrikeAI`（run.sh 自动拉取无 LICENSE 语料）、`MoLeft/ARTEX` / `fork-and-test/ARTEX` / `yuen70103/fork_ARTEX`（仅对比未采用）、`trhhubsd/ARTEX`（投毒源永久排除，已下架 404）、`assimon/dujiaoka` 与 `maajiko/Epay` 及 HackTricks 系（无 LICENSE）、`elastic/detection-rules`（Elastic-2.0 非 OSI）、`last-byte/PersistenceSniper`（Commons Clause 非 OSI），以及 GTFOBins / LOLBAS / Hacker-Recipes / chainsaw / jwt_tool / bbot / epusdt 等 GPL/AGPL 仅链接或外部 CLI 调用项目。

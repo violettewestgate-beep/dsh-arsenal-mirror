@@ -66,3 +66,17 @@
 - `redcanaryco/atomic-red-team`、`swisskyrepo/PayloadsAllTheThings`、`liamg/traitor`、`itm4n/PrivescCheck` 等：含现成攻击测试命令与利用代码，仅可在明确授权与隔离环境中使用。
 - `lizhipay/acg-faka`：根 `LICENSE` 实测为 `MIT License`（`Copyright (c) 2021 lizhipay`），本批镜像 `1.1.7`（`4f68b6b2…`）、`1.1.8`（`88b23841…`）与基线 commit `a1afb5b9…` 三个精确 pin 供版本差异与源码审计追溯。
 - 明确不镜像（保持只链接/外部调用/仅对比）：`QuantumNous/new-api`（AGPL-3.0，只链接/外部独立进程调用）、`Kxiandaoyan/CyberStrikeAI`（run.sh 自动拉取无 LICENSE 语料）、`MoLeft/ARTEX` / `fork-and-test/ARTEX` / `yuen70103/fork_ARTEX`（仅对比未采用）、`trhhubsd/ARTEX`（投毒源永久排除，已下架 404）、`assimon/dujiaoka` 与 `maajiko/Epay` 及 HackTricks 系（无 LICENSE）、`elastic/detection-rules`（Elastic-2.0 非 OSI）、`last-byte/PersistenceSniper`（Commons Clause 非 OSI），以及 GTFOBins / LOLBAS / Hacker-Recipes / chainsaw / jwt_tool / bbot / epusdt 等 GPL/AGPL 仅链接或外部 CLI 调用项目。
+
+## 2026-12-31 Release toolkit-mirror 源码归档补充（5 项：通用 CMS / DevOps 组件 T-037 pin 补齐）
+
+以下 5 个通用开源 CMS / DevOps 组件源码归档已上传至同一 Release `toolkit-mirror` 并登记进 `SOURCE-MANIFEST.json` 的 `release_archives`；远端 `size` 与服务端 `sha256` digest 全部核对一致，另经匿名无 token 下载 5/5 复核 sha256 一致。
+
+| 归档资产 | 上游仓库与 pin commit | 许可证 | 说明 |
+|---|---|---|---|
+| `WordPress__WordPress__911ec97ba042.tar.gz` | `WordPress/WordPress` @ `911ec97ba04253128a0d7c90a0dad65341a33ca4`，tag/ref `7.2` | GPL-2.0-or-later（`license.txt`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），已过管道下载执行/投毒特征扫描与逐成员 sha256 核验 |
+| `phpmyadmin__phpmyadmin__962857e4f63d.tar.gz` | `phpmyadmin/phpmyadmin` @ `962857e4f63d42e38f11ff4d63f5e722018add76`，tag/ref `5.2.3` | GPL-2.0-only（`LICENSE`，`composer.json` `license` 字段同为 `GPL-2.0-only`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），已过管道下载执行/投毒特征扫描与逐成员 sha256 核验 |
+| `jenkinsci__jenkins__d45767a96c55.tar.gz` | `jenkinsci/jenkins` @ `d45767a96c55103e240701ad9a662647ff6158ee`，tag/ref `jenkins-2.596` | MIT（`LICENSE.txt`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），已过管道下载执行/投毒特征扫描与逐成员 sha256 核验 |
+| `go-gitea__gitea__e6ebf1e5bc01.tar.gz` | `go-gitea/gitea` @ `e6ebf1e5bc01b3221743a1cd0615cf37d7dc8f03` | MIT（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），已过管道下载执行/投毒特征扫描与逐成员 sha256 核验 |
+| `gitlab-org__gitlab-foss__cbde02dd50b6.tar.gz` | `gitlab-org/gitlab-foss` @ `cbde02dd50b62359386c1c56de7b53d3ca9570e7`，tag/ref `v19.7.0` | MIT Expat 主体 + `doc/` CC BY-SA 4.0（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），已过管道下载执行/投毒特征扫描与逐成员 sha256 核验；GitLab 主仓在 GitLab.com，本包取官方 `gitlab-org/gitlab-foss`（项目 13083），已核归档内 **0 个 `ee/` 与 `jh/` 专有目录文件**，`doc/` 文档适用 CC BY-SA 4.0 |
+
+- GPL-2.0 组件（WordPress、phpMyAdmin）本仓不直接存放源码、不并入自有代码，仅以隔离 Release 归档提供版本锁定与源码审计追溯；如需修改或再分发须遵守 GPL-2.0 对应源码提供义务。

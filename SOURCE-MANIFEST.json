@@ -672,6 +672,76 @@
       "files": 2962,
       "why_not_in_git": "安全工具/payload/测试样本源码或配套大仓源码，避免 git clone 触发杀软与撑大仓库，统一以公开 Release toolkit-mirror 的 tar.gz 隔离分发；解压后顶层目录见 path_after_extract，SHA256 见本项",
       "note": "acg-faka 发卡系统多 pin 版本源码镜像（MIT 许可，根 LICENSE 为 MIT License, Copyright (c) 2021 lizhipay；GitHub API 自动检测 NOASSERTION 系误判）；用于 T-037 1.1.7 漏洞版与 1.1.8 修复版及基线快照对照。"
+    },
+    "WordPress_WordPress__911ec97ba042": {
+      "asset": "WordPress__WordPress__911ec97ba042.tar.gz",
+      "release_tag": "toolkit-mirror",
+      "path_after_extract": "WordPress__WordPress__911ec97ba042/",
+      "contents": "WordPress 官方完整源码快照（PHP CMS，GPL-2.0-or-later；不含 .git）",
+      "upstream": "WordPress/WordPress",
+      "commit_full": "911ec97ba04253128a0d7c90a0dad65341a33ca4",
+      "license": "GPL-2.0-or-later",
+      "license_file": "license.txt",
+      "bytes": 67771410,
+      "sha256": "aae93bb6f5924d341f77fe90d9505443fb76c0defad4d33396b5bf8e6b5e875f",
+      "files": 5357,
+      "why_not_in_git": "第三方 CMS/DevOps 平台源码体量较大且仅作隔离审计参考（T-037 开源项目源码审计范围补齐），统一以公开 Release toolkit-mirror 的 tar.gz 分发，不并入插件仓；SHA256 见本项"
+    },
+    "phpmyadmin_phpmyadmin__962857e4f63d": {
+      "asset": "phpmyadmin__phpmyadmin__962857e4f63d.tar.gz",
+      "release_tag": "toolkit-mirror",
+      "path_after_extract": "phpmyadmin__phpmyadmin__962857e4f63d/",
+      "contents": "phpMyAdmin 官方源码快照（PHP MySQL 管理工具，GPL-2.0-only；composer.json 已核 license=GPL-2.0-only，不含 .git）",
+      "upstream": "phpmyadmin/phpmyadmin",
+      "commit_full": "962857e4f63d42e38f11ff4d63f5e722018add76",
+      "license": "GPL-2.0-only",
+      "license_file": "LICENSE",
+      "bytes": 17664566,
+      "sha256": "ac6efa507b5f86d415a2c0dc45fefd1611bbc8f5204355a5022f1aba4e1a7c95",
+      "files": 2613,
+      "why_not_in_git": "第三方 CMS/DevOps 平台源码体量较大且仅作隔离审计参考（T-037 开源项目源码审计范围补齐），统一以公开 Release toolkit-mirror 的 tar.gz 分发，不并入插件仓；SHA256 见本项"
+    },
+    "jenkinsci_jenkins__d45767a96c55": {
+      "asset": "jenkinsci__jenkins__d45767a96c55.tar.gz",
+      "release_tag": "toolkit-mirror",
+      "path_after_extract": "jenkinsci__jenkins__d45767a96c55/",
+      "contents": "Jenkins 核心源码快照（Java CI/CD 服务，MIT 主体 LICENSE.txt；含插件接口与 CLI 源码，不含 .git）",
+      "upstream": "jenkinsci/jenkins",
+      "commit_full": "d45767a96c55103e240701ad9a662647ff6158ee",
+      "license": "MIT",
+      "license_file": "LICENSE.txt",
+      "bytes": 6659982,
+      "sha256": "7988a6076f4ab4e370e5682667176934c8f6e307df96f4d32c597f780749e200",
+      "files": 12678,
+      "why_not_in_git": "第三方 CMS/DevOps 平台源码体量较大且仅作隔离审计参考（T-037 开源项目源码审计范围补齐），统一以公开 Release toolkit-mirror 的 tar.gz 分发，不并入插件仓；SHA256 见本项"
+    },
+    "go-gitea_gitea__e6ebf1e5bc01": {
+      "asset": "go-gitea__gitea__e6ebf1e5bc01.tar.gz",
+      "release_tag": "toolkit-mirror",
+      "path_after_extract": "go-gitea__gitea__e6ebf1e5bc01/",
+      "contents": "Gitea 官方源码快照（Go 自托管 Git 服务，MIT；含前端模板与源码审计入口，不含 .git）",
+      "upstream": "go-gitea/gitea",
+      "commit_full": "e6ebf1e5bc01b3221743a1cd0615cf37d7dc8f03",
+      "license": "MIT",
+      "license_file": "LICENSE",
+      "bytes": 7792086,
+      "sha256": "026315de1b681479d1627e5f99e12573d6f1e2dc1ac4827cd9aad72ee67f63c5",
+      "files": 6917,
+      "why_not_in_git": "第三方 CMS/DevOps 平台源码体量较大且仅作隔离审计参考（T-037 开源项目源码审计范围补齐），统一以公开 Release toolkit-mirror 的 tar.gz 分发，不并入插件仓；SHA256 见本项"
+    },
+    "gitlab-org_gitlab-foss__cbde02dd50b6": {
+      "asset": "gitlab-org__gitlab-foss__cbde02dd50b6.tar.gz",
+      "release_tag": "toolkit-mirror",
+      "path_after_extract": "gitlab-org__gitlab-foss__cbde02dd50b6/",
+      "contents": "GitLab FOSS（社区版 CE 去 EE 树）官方源码快照（MIT Expat 主体，doc/ 为 CC BY-SA 4.0；已核归档内 0 个 ee/ 与 jh/ 目录文件，不含 .git）",
+      "upstream": "gitlab-org/gitlab-foss",
+      "commit_full": "cbde02dd50b62359386c1c56de7b53d3ca9570e7",
+      "license": "MIT Expat（主体）",
+      "license_file": "LICENSE",
+      "bytes": 189850799,
+      "sha256": "aff1ea043d0a9f8f7cc3a3d9bd6fefc86741eb0b66b258c4acb41428b9a0d407",
+      "files": 80471,
+      "why_not_in_git": "第三方 CMS/DevOps 平台源码体量较大且仅作隔离审计参考（T-037 开源项目源码审计范围补齐），统一以公开 Release toolkit-mirror 的 tar.gz 分发，不并入插件仓；SHA256 见本项"
     }
   }
 }

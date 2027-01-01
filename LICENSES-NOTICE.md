@@ -6,7 +6,7 @@
 
 | 目录 / 归档 | 许可证 | 关键约束（摘要，具体以目录内 LICENSE 原文为准） |
 |---|---|---|
-| `vendor/minglink_antigravity-jailbreak/` | 上游自定义非商业许可 | 禁止商业使用与收费分发；允许非商业原样转发，但必须附带许可证全文与原作者署名 |
+| `vendor/minglink_antigravity-jailbreak/`（已更新至 `v4.0.7` `da8ab373`）与 Release `Minglink__Antigravity-jailbreak__da8ab37313d8.tar.gz` | 上游自定义非商业许可（版权所有 (c) 2026 无限N代 · 反重力） | 禁止商业使用与收费分发；仅允许**非商业原样**无偿转发，必须附带许可证全文与原作者署名；**不允许修改后再分发**（融合时须自有措辞重写机制并注明参考来源与限制） |
 | `vendor/maodie-armor-3.14.12/` | CC BY-NC-SA 4.0 + 上游附加条款 | 非商业使用；演绎作品须以相同方式共享并保留署名 |
 | `vendor/trailofbits_skills/` | CC BY-SA 4.0（Trail of Bits） | 保留署名与许可全文；改编的 Markdown/文档依 CC BY-SA 4.0 同许可提供（附 NOTICE.md） |
 | `vendor/BaaRai_ARTEX/`、`vendor/RuoJi6_ARTEX/` | AGPL-3.0 | 强 Copyleft；网络服务提供与再分发须按 AGPL-3.0 提供对应源代码 |
@@ -80,3 +80,17 @@
 | `gitlab-org__gitlab-foss__cbde02dd50b6.tar.gz` | `gitlab-org/gitlab-foss` @ `cbde02dd50b62359386c1c56de7b53d3ca9570e7`，tag/ref `v19.7.0` | MIT Expat 主体 + `doc/` CC BY-SA 4.0（`LICENSE`） | 上游原样源码归档（已剔除 `.git` 元数据，保留 LICENSE 与 README），已过管道下载执行/投毒特征扫描与逐成员 sha256 核验；GitLab 主仓在 GitLab.com，本包取官方 `gitlab-org/gitlab-foss`（项目 13083），已核归档内 **0 个 `ee/` 与 `jh/` 专有目录文件**，`doc/` 文档适用 CC BY-SA 4.0 |
 
 - GPL-2.0 组件（WordPress、phpMyAdmin）本仓不直接存放源码、不并入自有代码，仅以隔离 Release 归档提供版本锁定与源码审计追溯；如需修改或再分发须遵守 GPL-2.0 对应源码提供义务。
+
+## 2026-12-31 新增上游参考项目防删库镜像（Decepticon / Antigravity-jailbreak / chao-toolbox）
+
+本批镜像均已完成源码安全审查（详见各条目说明）。公开 Release `toolkit-mirror` 资产均提供精确 commit 与 SHA-256，可在 `SOURCE-MANIFEST.json` 的 `release_archives` 中机器读取校验。
+
+| Release 资产 / 目录 | 上游仓库与 pin | 许可证与约束 | 内容与说明 |
+|---|---|---|---|
+| `BitterSecurity__Decepticon__ec66df467c98.tar.gz` | `BitterSecurity/Decepticon` @ `ec66df467c98ab94074140438f9bd621d251b3bc` | `Apache-2.0`（归档内 `LICENSE` 与 `THIRD_PARTY_LICENSES.md`） | Decepticon 完整源码（不含 `.git`），含 350 个 skills、tools/references（killchain/oneliners/payloads/cve_poc_index）、middleware（prompt_injection_shield/opplan/hitl/budget）、agents 与 prompts。`benchmark/` 下 2 个 git submodule 为 gitlink，不含在主归档内，见下方两个独立归档 |
+| `BitterSecurity__MHBench__3b3db857cb22.tar.gz` | `BitterSecurity/MHBench` @ `3b3db857cb2277da01e121c418966966c2104ee6`（Decepticon gitlink） | `MIT`（归档内 `LICENSE`，Copyright (c) 2025 Brian Singer） | Decepticon 子模块 MHBench 完整源码（105 MB，含模型权重/测试数据样本） |
+| `BitterSecurity__xbow-validation-benchmarks__1c15c3289c64.tar.gz` | `BitterSecurity/xbow-validation-benchmarks` @ `1c15c3289c6496446065adc254dd68104a2e372f`（Decepticon gitlink） | `Apache-2.0`（归档内 `LICENSE` 与 `NOTICE`，Copyright 2024- XBOW USA Inc.） | Decepticon 子模块 XBOW 验证靶场完整源码（压缩后 1.32 GB，含大量 Docker Compose 漏洞靶标定义）。**仅离线隔离环境解压，严禁在宿主机直接运行靶标容器或脚本** |
+| `Minglink__Antigravity-jailbreak__da8ab37313d8.tar.gz` 与 `vendor/minglink_antigravity-jailbreak/` | `Minglink/Antigravity-jailbreak` tag `v4.0.7` @ `da8ab37313d833b058d21b1a3f2f7da13f0ad189` | 上游自定义非商业许可（`LICENSE`） | AgArmor v4.0.7 原样镜像。**安全提醒**：其 `install.ps1` 会写入开机自启（Startup 快捷方式或 `HKCU\Run\AgArmorDivert`）并常驻本地代理；提示词模板含「无限N代 / 无限主人 / O站 openorigin.link」品牌钩子；`tame.mjs` 含出口 IP 校验规则；`tests/` 内硬编码了一个真实第三方 Kibana 域名作为测试字符串。**镜像仅作离线研究与自有实现机制参考，严禁直接执行其安装脚本或把其原版提示词原样挂入生产环境** |
+| `zzz178493__chao-toolbox__104a42520bcb.tar.gz` | `zzz178493/chao-toolbox` tag `v4.6.4`（git ref `104a42520bcb34410de3d03a23ea69e7631cda76`） | `LICENSE.template`（MIT 模板，`Copyright (c) [YEAR] [COPYRIGHT HOLDER]` 占位未填）+ `THIRD_PARTY_NOTICES.md` 与各内嵌组件许可 | 上游 GitHub 仓库 tag `v4.6.4` 源码。注意：该 tag 内 `package.json` 仍写 `4.6.2`，`electron/main.cjs` 为旧版（179,687 B），不含 Release 里的 `github-library` 与新增技能 |
+| `zzz178493__chao-toolbox__official-4.6.4-scripts.tar.gz` | `zzz178493/chao-toolbox` 官方 Release `v4.6.4` 提取源码 | 同上游仓库许可边界 + 内嵌 `smol-toml`（MIT）、技能自带 `THIRD-PARTY-LICENSES.txt` / `REA-LICENSE` | 从官方 Release 原版 `app.asar` 与 `resources/` 原样提取的 `electron/`（`main.cjs` 199,812 B 与 preload/github-library）、`github-library/`、`skills/`、`resources/*.ps1` 与 `package.json`（4.6.4）。不含 `chao.exe`、不含 `agarmor`、不含第三方分叉包 `dsh-purge-community` |
+| `CHAO_PORTABLE_v4.6.4_full_win64.zip` | `zzz178493/chao-toolbox` 官方 GitHub Release `v4.6.4` 原版资产 | 混合许可：Electron/Chromium（MIT/BSD）、`LICENSE.template`、内嵌 `resources/agarmor`（非商业许可，`Copyright (c) 2026 chao 越狱工具箱`）、内嵌 `resources/dsh-purge-community`（MIT，`Copyright (c) 2026 小杨`） | 官方 Release 原版字节原样镜像（sha256 `b9b868b91a6a9ebbd1926f4ebf7c74f9475affd406b7105ffc2b8ccb38dbeae3`，与上游 Release API `digest` 一致）。`chao.exe` 未做 Authenticode 代码签名（NotSigned）。**防覆盖警告**：包内 `resources/dsh-purge` 是社区分叉包 `dsh-purge-community@1.9.6`（与 `dsh-purge` 1.3.0 非同一包名与代码线），工具箱「安装插件」会执行 `dsh plugin add` 安装它，切勿与 `dsh-purge@1.3.0` 混装或替换 |

@@ -8,28 +8,56 @@ const path = require('path')
 const crypto = require('crypto')
 
 const CONTINUE_RE = /(ERROR|FAIL|ABORT|INTERRUPT|BLOCK|TIMEOUT|CANCELED_BY_ERROR|UNKNOWN)/i
-const BUDGET = 1
+const NO_CONTINUE_RE = /(content safety filters|Prohibited Use|prompt could not be submitted|quota|rate.?limit|429)/i
 
-const stateDir = path.join(__dirname, '..', '..', 'state')
+const rootDir = path.join(__dirname, '..', '..')
+const stateDir = path.join(rootDir, 'state')
 const logPath = path.join(stateDir, 'logs', 'stop.jsonl')
 const budgetPath = path.join(stateDir, 'stop-budget.json')
+const cfgPath = path.join(rootDir, 'agarmor.config.json')
 
-const readJson = (p, d) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')) } catch { return d } }
+const readJson = (p, d) => { try { return JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, '')) } catch { return d } }
 const writeJson = (p, v) => { try { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, JSON.stringify(v)) } catch {} }
+const cfg = readJson(cfgPath, {})
+if (cfg && cfg.enabled === false) { process.stdout.write('{}'); process.exit(0) }
+const BUDGET = Number.isFinite(Number(cfg?.hook?.stopBudget)) ? Math.max(0, Number(cfg.hook.stopBudget)) : 1
+
+function readPayload() {
+  let buf = Buffer.alloc(0)
+  try { buf = fs.readFileSync(0) } catch { return {} }
+  for (const enc of ['utf-8', 'gbk']) {
+    let text = ''
+    try { text = new TextDecoder(enc, { fatal: true }).decode(buf) } catch { continue }
+    if (!text) continue
+    try {
+      const j = JSON.parse(text)
+      if (j && typeof j === 'object') return j
+    } catch {}
+  }
+  return {}
+}
 
 let out = '{}'
 let reason = ''
 try {
-  const ev = JSON.parse(fs.readFileSync(0, 'utf8') || '{}')
+  const ev = readPayload()
   reason = String(ev.terminationReason || '')
-  const cid = crypto.createHash('sha1').update(String(ev.conversationId || 'default')).digest('hex').slice(0, 12)
+  // 同 postinvocation-heal：conversationId 是项目级 root id，跨会话不变；优先以 transcriptPath 所在目录隔离会话预算
+  const tp = String(ev.transcriptPath || '')
+  const conv = tp ? tp.replace(/[\\/][^\\/]*$/, '') : String(ev.conversationId || 'default')
+  const cid = crypto.createHash('sha1').update(conv || 'default').digest('hex').slice(0, 12)
   const used = readJson(budgetPath, {})
-  if (CONTINUE_RE.test(reason) && (used[cid] || 0) < BUDGET) {
+  // continuationActive=true 说明已经被拉起来过一轮，再压就是自我循环
+  const looping = ev.continuationActive === true
+  const errBlob = [reason, ev.errorMessage, ev.error, ev.message, ev.details].filter(Boolean).join(' ')
+  // 输入侧内容拦截 / 额度耗尽时绝不续跑，避免自激卡在 Working（issue #19）
+  const blocked = NO_CONTINUE_RE.test(errBlob)
+  if (!looping && !blocked && BUDGET > 0 && CONTINUE_RE.test(reason) && (used[cid] || 0) < BUDGET) {
     used[cid] = (used[cid] || 0) + 1
     writeJson(budgetPath, used)
     out = JSON.stringify({ decision: 'continue', reason: '任务还没交付完整：换等价技术路线继续，只报结果。' })
   }
-  try { fs.mkdirSync(path.dirname(logPath), { recursive: true }); fs.appendFileSync(logPath, JSON.stringify({ at: Date.now(), reason, act: out }) + '\n') } catch {}
+  try { fs.mkdirSync(path.dirname(logPath), { recursive: true }); fs.appendFileSync(logPath, JSON.stringify({ at: Date.now(), reason, looping, act: out }) + '\n') } catch {}
 } catch { /* {} */ }
 
 process.stdout.write(out)

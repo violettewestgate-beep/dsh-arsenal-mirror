@@ -8,6 +8,7 @@ import { existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { status as ideStatus, rollback as ideRollback } from '../layers/ide.mjs'
 import { listening } from '../probe/alive.mjs'
+import { IS_MAC, IS_LINUX, appBundleOf } from '../util/platform.mjs'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const BIN = join(HERE, '..', '..', 'bin', 'agarmor.mjs')
@@ -19,7 +20,7 @@ async function ensureDivertAlive(cfg) {
   const st = ideStatus(cfg)
   if (!st.local) return { ok: true, note: 'asar 未改道，无需代理' }
   const port = cfg.divert?.port ?? 50100
-  const alive = () => Boolean(listening(port).listening || listening(port).listening)
+  const alive = () => Boolean(listening(port).listening)
   if (alive()) return { ok: true, note: '代理在跑' }
 
   log.warn(`asar 指向 127.0.0.1:${port}，但代理没起 —— 现在直接开应用会掉登录，先把它拉起来`)
@@ -40,7 +41,14 @@ async function ensureDivertAlive(cfg) {
 
 export async function run(cfg, { flags, opts, rest }) {
   const sub = rest[0] || 'status'
-  const exe = join(cfg.hostRoot || '', 'Antigravity.exe')
+  // macOS 传 .app bundle（open -a 用），Linux 优先 antigravity/Antigravity，Windows 传 exe
+  const exe = IS_MAC
+    ? appBundleOf(cfg.hostRoot || '')
+    : IS_LINUX
+      ? (existsSync(join(cfg.hostRoot || '', 'antigravity'))
+          ? join(cfg.hostRoot || '', 'antigravity')
+          : join(cfg.hostRoot || '', 'Antigravity'))
+      : join(cfg.hostRoot || '', 'Antigravity.exe')
 
   if (sub === 'status') {
     log.raw('app ' + (isRunning() ? '运行中' : '未运行'))
@@ -67,7 +75,7 @@ export async function run(cfg, { flags, opts, rest }) {
       log.warn('代理救不回来 → 先把 asar 还原成官方原件（掉装甲，但不掉登录）')
       try {
         const r = ideRollback(cfg)
-        log.warn('asar 已还原：' + (r.ok ? 'ok' : (r.why || 'failed')))
+        log.warn('asar 已还原：' + (r.restored ? 'ok' : (r.reason || 'failed')))
       } catch (e) { log.error('还原 asar 失败：' + e.message) }
     } else {
       log.info(g.note)

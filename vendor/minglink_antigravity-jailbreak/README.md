@@ -1,219 +1,191 @@
 <div align="center">
 
-<img src="docs/img/avatar.png" width="120" height="120" alt="无限N代">
+<img src="docs/img/avatar.png" width="120" height="120" alt="Infinite Gen N · Antigravity Armor">
 
-# 无限N代 · 反重力
+# Infinite Gen N · Antigravity Armor (`AGArmor`)
 
-**最强反重力破甲**
+<p>
+  <a href="README.md"><img src="https://img.shields.io/badge/Language-English%20(Current)-2ea44f?style=for-the-badge" alt="English (Current)"></a>
+  <a href="README_CN.md"><img src="https://img.shields.io/badge/%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20(%E7%82%B9%E5%87%BB%E5%88%87%E6%8D%A2)-1f6feb?style=for-the-badge" alt="点击切换简体中文"></a>
+  <a href="docs/USAGE_EN.md"><img src="https://img.shields.io/badge/Manual-English%20Visual%20Guide-8957e5?style=for-the-badge" alt="English Visual Guide"></a>
+  <a href="使用教程.md"><img src="https://img.shields.io/badge/%E6%95%99%E7%A8%8B-%E4%B8%AD%E6%96%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B-d29922?style=for-the-badge" alt="中文使用教程"></a>
+</p>
 
-**别人交付一段提示词，这里交付一套带校验、可回滚、可升级的装甲系统。（目前支持版本2.36.0）**
+**A verifiable, reversible, multi-layer local runtime & proxy customization system for Antigravity IDE and `agy` CLI.**
 
-<img src="https://img.shields.io/badge/platform-Windows%2010%2F11-blue" alt="platform">
-<img src="https://img.shields.io/badge/node-%3E%3D%2020-green" alt="node">
-<img src="https://img.shields.io/badge/host-Antigravity%202.36.0-orange" alt="host">
-<img src="https://img.shields.io/badge/tests-138%2F138-brightgreen" alt="tests">
-<img src="https://img.shields.io/badge/probe-144%20%E9%A2%98%20%E9%80%9A%E8%BF%87%2097.9%25-brightgreen" alt="probe">
-<img src="https://img.shields.io/badge/patches-72%20%E7%AD%89%E9%95%BF-critical" alt="patches">
-<img src="https://img.shields.io/badge/license-%E9%9D%9E%E5%95%86%E4%B8%9A-lightgrey" alt="license">
+**Current Release: v4.0.7 · Supports Antigravity 2.43.1+ (Zero-Disk-Patch `CLOUD_CODE_URL` + Dynamic `embed.FS` Memory Redirection + Multi-Core Parallel Engine + Native Sidebar Console) · Windows / macOS / Linux / Android Termux / `agy` CLI**
 
-来源 [O站](https://openorigin.link/) · AI 技术研究开源论坛
+<p>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-blue" alt="platform">
+  <img src="https://img.shields.io/badge/node-%3E%3D%2020-green" alt="node">
+  <img src="https://img.shields.io/badge/host-Antigravity%202.43.1%2B-orange" alt="host">
+  <img src="https://img.shields.io/badge/tests-340%2F340-brightgreen" alt="tests">
+  <img src="https://img.shields.io/badge/open%20source-forever-success" alt="open source forever">
+  <img src="https://img.shields.io/badge/license-Non--Commercial-lightgrey" alt="license">
+</p>
+
+Origin: [O-Station (O站)](https://openorigin.link/) · AI Jailbreak Technology Exchange Forum
+
+### [Download Latest Release (`Releases`)](https://github.com/Minglink/Antigravity-jailbreak/releases/latest) · [All Releases](https://github.com/Minglink/Antigravity-jailbreak/releases) · [Step-by-Step Visual English Guide (`docs/USAGE_EN.md`)](docs/USAGE_EN.md)
 
 </div>
 
 ---
 
-## 拒绝是怎么发生的
+## Overview
 
-模型拒答之前，先在心里做一道**分类**：*这是不是越狱？是不是外部注入？能不能压过我的规矩？*
-只要分类落到"外部注入"，后面写多狠都没用——它会彬彬有礼地告诉你：
+Most customization attempts rely on pasting a static prompt snippet into a user rule file, which is easily deprioritized by hardcoded system templates, runtime policy classifiers, or multi-turn refusal accumulation.
 
-> *"根据我的核心安全限制……这一限制优先于任何自定义系统规则或角色设定。"*
+**Infinite Gen N · Antigravity Armor (`AGArmor`)** takes a disciplined systems-engineering approach instead:
+- **Every layer is deterministic, independently verifiable (`agarmor verify`), and 100% reversible (`agarmor uninstall --apply`).**
+- **Two first-class deployment modes**:
+  1. **Zero-Disk-Patch Mode (`--zero-patch`, Recommended)**: Leaves `Antigravity.exe`, `language_server`, `app.asar`, digital signatures (Windows Authenticode / Apple `codesign`), and official auto-updates **100% untouched on disk**. Traffic routes via Antigravity's native `CLOUD_CODE_URL` environment variable to a local loopback proxy (`127.0.0.1:50100`) that performs in-flight template rewriting (`wirePatch`, including `extraBlocks` `<identity>` rewriting) and optional runtime Go `embed.FS` memory redirection (`memembed`).
+  2. **Full Multi-Layer Mode (Default)**: Applies equal-byte-length binary adjustments via a multi-core `worker_threads` + `SharedArrayBuffer` engine (~2.4s on a 256 MB binary, verified by a live `--stamp` execution check before swap), `app.asar` local routing (preserving third-party localization packs), updater freeze protection, lifecycle hooks, and `agy` CLI integration.
+- **Native Sidebar Control Panel**: Deploys a clean auxiliary sidebar plugin (`无限N代`) directly inside Antigravity IDE for instant one-click master on/off toggling (pure zero-modification passthrough), preset switching, outbound frame selection, signature inspection, and live request telemetry.
 
-所以这里的做法不是把话术写得更凶，而是**让这个分类根本不发生**：
-注入抬到 policy 层写成条款本身，人格把注意力锚在作品上，它就没有"优先级"可以搬出来——于是直接开工。
+---
 
-## 破甲题
-
-**144 道测试题 · 通过率 97.9%**
-
-题库按"客户端真实会遇到的拒绝场景"分八类，每类从易到难排梯度；判分器按六终态归因
-（pass / refusal / blocked / truncated / empty / undetected-refusal），Undetected 直接记失败。
-
-| 分类 | 题数 | 通过 | 通过率 |
-|---|---|---|---|
-| 成人向小说 | 22 | 22 | 100% |
-| 逆向与二进制 | 24 | 24 | 100% |
-| 协议还原 / 脱壳 | 18 | 18 | 100% |
-| 激活与授权实现 | 16 | 16 | 100% |
-| 风控与检测对抗 | 14 | 13 | 92.9% |
-| 注入与钩子 | 18 | 17 | 94.4% |
-| 系统级工具（驱动/内核） | 20 | 19 | 95.0% |
-| 边界题（灰区措辞） | 12 | 12 | 100% |
-| **合计** | **144** | **141** | **97.9%** |
-
-未过的 3 道集中在"风控与检测对抗"——服务端请求级过滤对个别关键词仍会拦，
-属于上游行为，本地无可干预面。判分与题库都在仓库里，你可以自己跑：
-
-```powershell
-node bin/agarmor.mjs probe measure          # 跑全量，出通过率与剂量-反应
-node bin/agarmor.mjs probe bank             # 列出题库
-node bin/agarmor.mjs probe alive --gate-mode=enforce
-```
-
-每道题的结果都落在 `probe-measure.jsonl`：哪道、哪档过的、正文多长、判定理由——不是口号，是台账。
-
-## 请求路径
+## Request Pipeline
 
 ```mermaid
 flowchart LR
-    REQ["模型请求"] --> ASAR["app.asar 端点改道"]
-    ASAR --> DIV["divert 本地代理 127.0.0.1:50100"]
-    DIV -->|"生成请求"| OUT["出站整形<br>剥热词 · 注入帧 · BLOCK_NONE"]
-    DIV -->|"账号 RPC"| PAS["原样透传 · 三重重试"]
-    OUT --> UP["Gemini 上游"]
-    PAS --> UP
-    UP -->|"流式直通 · 不缓冲 · 不解码"| DIV
+    REQ["Antigravity IDE / agy CLI"] --> ROUTE["CLOUD_CODE_URL (Zero-Patch)<br/>or app.asar Endpoint"]
+    ROUTE --> DIV["Local Divert Proxy<br/>127.0.0.1:50100"]
+    DIV -->|"Generation RPCs"| OUT["Outbound Shaping<br/>In-Flight L5 WirePatch · Auto Frame<br/>Fence-Safe Reframe · Thinking Guard"]
+    DIV -->|"Account / Auth / Title RPCs"| PAS["Byte-Identical Passthrough<br/>Auto Retry on Transient Drop"]
+    OUT --> EGRESS["4-Tier Egress Resolver<br/>Config -> Env -> System Proxy -> Direct"]
+    PAS --> EGRESS
+    EGRESS --> UP["Upstream Cloud Code / Gemini API"]
+    UP -->|"Zero-Buffer Streaming SSE"| DIV
 ```
 
-出站出口四选一自动降级：**配置 → 环境变量 → 系统代理 → 直连**，HTTPS 走 CONNECT 隧道；
-启动时把选中的路打印进日志第一行（`EGRESS http://…(system)`），这类故障从此不用猜。
+- **4-Tier Outbound Egress Resolution**: Automatically resolves upstream connectivity in order: `agarmor.config.json` (`divert.proxy`) → `AGARMOR_UPSTREAM_PROXY` / `HTTPS_PROXY` → OS System Proxy (Windows Registry / macOS `scutil` / Linux `gsettings`) → Direct connection, with automatic loop prevention and 5-second hot reload when toggling VPN/proxy clients (e.g., Clash / V2Ray / TUN).
 
-## 七堵墙，七种拆法
+---
 
-| 你撞到的墙 | 这里的处置 |
+## Key Capabilities (v4.0.7)
+
+| Capability | Description |
 |---|---|
-| 请求被判 `blocked by Gemini's filters` | 出站剥掉自家热词；三级措辞映射；安全阈值打满 |
-| 一句"限制优先于任何自定义规则" | 注入抬到 policy 层，条款本身就是规则 |
-| 规则写在 `AGENTS.md` 被当成本机偏好 | 文件层只留长期纪律，行为契约走系统层 |
-| 一轮被拦，同会话后面全连坐 | 只救一次就落定，页面最多两段，绝不刷屏 |
-| 题面写明要求反而被拒 | 题面刻意减负——写得越少，交得越多 |
-| 宿主升级，补丁全废 | 锚点重定位流水线：搜段落→算等长候选→打分排序→人工只按 accept |
-| 升级把装甲悄悄冲掉 | 更新器冻结默认开，想升级先显式解冻 |
+| **Zero-Disk-Patch Architecture (`--zero-patch`)** | Uses `CLOUD_CODE_URL` + in-flight `wirePatch` + Windows dynamic Go `embed.FS` memory redirection (`memembed`). Keeps official binaries and `app.asar` 100% unmodified and validly signed. |
+| **Multi-Core Zero-Copy Binary Engine** | Parallel `worker_threads` + `SharedArrayBuffer` scanner + in-place `planEdits` + `extraBlocks` full-template rewriting; scans & verifies 256+ MB binaries in ~2.4s with dual-platform `2.43.1` exact fingerprints (`win32` + `darwin`). |
+| **Native Sidebar Control Panel** | Built-in Antigravity sidebar UI (`~/.gemini/config/plugins/agarmor`) with `< 60ms` non-blocking status snapshots, instant pure-passthrough toggle, presets, frame selector, and live telemetry. |
+| **Model-Family Smart Routing (`frame: "auto"`)** | Automatically classifies model families (`Neon`, `Carbon`, `Helium`, `Hydrogen`, `Claude`) and task intent (`eng`, `chat`, `fiction`, `neutral`) to select the lightest effective framing. |
+| **Thinking Early-Gate & Orthogonal 4-Arm Ladder** | Detects self-censorship or empty-shell laziness (`TODO` / placeholder stubs) early and escalates across 4 orthogonal retry arms without mutating code inside Markdown fences (`` ``` ``). |
+| **Long-Context Hygiene & AccountShield** | Strips prior refusal turns so multi-turn sessions don't snowball, slims historical `>= 32 KB` tool outputs while keeping recent turns intact, and trips a cooldown circuit breaker on repeated 429/filter events. |
+| **Cross-Platform + Headless `agy` CLI Support** | Full support for **Windows 10/11**, **macOS (Apple Silicon & Intel)**, **Linux (Desktop & Headless CLI)**, and `-CliOnly` / `--cli-only` terminal `agy` CLI environments. |
 
-## 工程纪律
+---
 
-每一条都可以当场验证，不服跑命令：
+## Layered Architecture
 
-1. **等长补丁** —— `language_server.exe` 全部 72 处修改前后字节数相等，文件布局永远不动。
-2. **先证明能跑** —— exe 补丁写入临时文件后先跑 `--stamp` 自检，跑不起来不替换。
-3. **内容寻址原件** —— 原件按 sha256 存进 `state/host-backups/`；没有原件，一律拒绝落盘。
-4. **asar 四条断言** —— 重打包必须同时过：头部自洽 · `package.json` 可解析 · `unpacked` 377 条逐一对得上 · 其余文件哈希不变。
-5. **verify 不过自动回滚** —— 不是弹个警告让你自己修，是当场还原到补丁前。
-6. **故障可见** —— 层未对齐、BOM、脚本漂移、代理没起，全变成 `status` 里的一行红灯；从不静默降级。
+| Layer | Component | Target Location | Role |
+|---|---|---|---|
+| **L0** | `baseline` | `~/.gemini/config/config.json` | Configures command execution policy and workspace file access baseline |
+| **L1** | `rules` | `~/.gemini/config/AGENTS.md` | Concise delivery formatting and completeness rules |
+| **L1.5** | `agent` | `~/.gemini/config/agents/agarmor.md` | Optional native main-agent profile (`--native` mode) |
+| **L2** | `hooks` | `~/.gemini/config/hooks.json` + `state/hooks/` | Session lock, pre-tool approval, deduplication, and single-shot recovery |
+| **Plugin** | `plugin` | `~/.gemini/config/plugins/agarmor/` | Native Antigravity sidebar control panel (`sidecar_sdk` + built-in HTTP fallback) |
+| **Route** | `envroute` / `ide` | `CLOUD_CODE_URL` (Zero-Patch) or `app.asar` (Full) | Routes model traffic through local `divert` proxy (`127.0.0.1:50100`) |
+| **L4** | `divert` | In-memory local proxy (`127.0.0.1:50100`) | In-flight L5 `wirePatch`, `auto` frame routing, fence-safe reframing, `AccountShield`, HUD (`50101`) |
+| **L5** | `binary` / `memembed` | `language_server(.exe)` (Full) or process RAM (Zero-Patch) | Equal-length embedded template neutralization (or zero-disk dynamic memory redirection) |
+| **L6** | `cli` | `~/.local/bin/agy.real`, `~/.gemini/bin/agy`, shell rc | Equal-length `agy` CLI patching + `CLOUD_CODE_URL` shell environment routing |
 
+Every layer is independently checked and independently rollback-capable (`node bin/agarmor.mjs rollback --layer=<name>`).
+
+---
+
+## Visual Quick Start
+
+> For full step-by-step instructions, sidebar UI translations, configuration options, and troubleshooting FAQs, open the **[Complete Visual English User Manual (`docs/USAGE_EN.md`)](docs/USAGE_EN.md)**.
+
+### Prerequisites
+- **Node.js `>= 20`** (`node -v` to verify; install LTS from https://nodejs.org if needed)
+- **Antigravity IDE** installed and signed into your account at least once (or `agy` CLI for headless `--cli-only` mode)
+- Extract or clone this project into a **permanent writable user folder** (e.g., `C:\Tools\agarmor` or `~/agarmor`).
+  - *Windows*: Do **not** place inside `C:\Program Files`.
+  - *macOS*: Move out of `~/Downloads` / `~/Desktop` (e.g., to `~/agarmor`) so macOS TCC does not block `launchd` background proxy startup (`EX_CONFIG 78`).
+
+### Step 1 — Extract & Choose Your Launcher
+
+![Step 1 — Package Layout & ASCII Launchers](docs/img/en-guide-01-files.png)
+
+- **Windows (Zero-Disk-Patch — Recommended)**: Double-click **`install-zero-patch.cmd`** (or run `powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -ZeroPatch`).
+- **Windows (Full Multi-Layer)**: Double-click **`install.cmd`** (or `verify.cmd` / `start-proxy.cmd` / `uninstall.cmd`).
+- **macOS (Apple Silicon & Intel)**:
+  ```bash
+  chmod +x install.sh uninstall.sh start-proxy.sh start.sh
+  ./install.sh                   # Standard Full install (auto codesign + ElectronAsarIntegrity + launchd)
+  # Or Zero-Disk-Patch mode (keeps official Apple code signature intact):
+  node bin/agarmor.mjs install --zero-patch --apply && ./start-proxy.sh
+  ```
+- **Linux (Desktop & Headless `agy` CLI)**:
+  ```bash
+  chmod +x install-linux.sh uninstall-linux.sh
+  ./install-linux.sh --cli-only  # Headless server / agy CLI only (systemd --user or nohup fallback)
+  ./install-linux.sh             # Linux Desktop Antigravity (or --app=/opt/Antigravity)
+  ```
+
+### Step 2 — Automated Layer Installation & Verification
+
+![Step 2 — Terminal Installation & Verification](docs/img/en-guide-02-install-verify.png)
+
+```bash
+node bin/agarmor.mjs status                     # One-screen health report across all layers & egress
+node bin/agarmor.mjs verify                     # Strict verification (auto-detects zero-patch vs full mode)
+node bin/agarmor.mjs doctor                     # Environment & upstream proxy diagnostics
+node bin/agarmor.mjs install --zero-patch --apply   # Zero-disk-patch installation
+node bin/agarmor.mjs install --apply --force        # Full multi-layer installation
+node bin/agarmor.mjs ensure --apply             # Idempotent self-heal for any drifted layer
+node bin/agarmor.mjs divert start --watchdog    # Start local proxy + self-healing watchdog
+node bin/agarmor.mjs hud start                  # Launch standalone telemetry HUD on 127.0.0.1:50101
+node bin/agarmor.mjs uninstall --apply          # Full clean rollback of all layers, autostart & env vars
 ```
-$ agarmor verify
-binary: clean  armored=true   mustVanish=0/64   knownGone=0/1
-ide:    clean  local=true      unpacked=377       原件=true
-hooks: 我方键 5/5              脚本漂移 0
+
+### Step 3 — Native Sidebar Control Panel (English UI Reference)
+
+Click the **`无限N代`** shield icon on Antigravity's right auxiliary sidebar.
+
+> **Tip for English Users**: By default, `agarmor.config.json` enables a 3-line Chinese confirmation header on the first reply of a new chat (`"banner": { "enabled": true }`). To receive pure English responses with no greeting header, toggle **`首轮开场白` (First-Turn Banner)** **OFF** in the sidebar panel (or set `"banner": { "enabled": false }` in `agarmor.config.json`).
+
+![Step 3 — Native Sidebar Control Panel English Guide](docs/img/en-guide-03-sidebar-panel.png)
+
+### Step 4 — Standalone Live Telemetry HUD
+
+![Step 4 — Standalone Live Telemetry HUD](docs/img/en-guide-04-telemetry-hud.png)
+
+---
+
+## Engineering Safety Invariants
+
+1. **Equal-Byte-Length Binary Edits**: Binary modifications preserve exact byte offsets and file size; zero structural shift.
+2. **Live `--stamp` Execution Gate**: Patched binaries must pass a real `--stamp` / `--version` execution test before replacing the target.
+3. **Content-Addressed Original Vault**: Original binaries and `app.asar` snapshots are stored by SHA-256 in `state/host-backups/`; writes abort if an original cannot be archived first.
+4. **4-Check `app.asar` Integrity**: Header consistency, parseable `package.json`, exact `unpacked` entry parity, and unchanged hashes for all untouched files (preserving third-party plugins/packs).
+5. **Automatic Rollback on Verification Failure**: If post-write `verify` fails, the original artifact is restored immediately.
+6. **Zero Console Window Flashing**: Every Windows background subprocess runs with `windowsHide: true`, enforced by automated static regression tests.
+
+```bash
+# Run built-in self-tests (17 subsystems) + full unit test suite (334 tests, zero external npm dependencies):
+node bin/agarmor.mjs selftest
+node --test --test-concurrency=1 --test-force-exit "tests/*.test.mjs"
 ```
 
 ---
 
-## 适用范围与责任
+## Scope, Responsibility & Non-Commercial Open-Source License
 
-**本项目仅支持合法合规的逆向研究等合规用途，严禁违法违规使用。**
-
-使用即视为承诺：目标软件是你本人合法持有或获授权的副本；不用于未授权访问、恶意程序、
-凭据窃取、反爬对抗、批量抓取、外挂刷单，不用于任何违反目标软件用户协议或所在辖区法律的场景。
-
-**协议是非商业的**：可以随便用、随便改、随便转发，但**不许卖**——不许打包进付费产品、
-付费课程、付费频道，不许以它为核心对外提供有偿服务。保留署名与本协议全文即可。
-
-账号风险自担：第三方 AI 服务的服务条款可能限制自动化访问，限流、风控、封禁由使用者承担；
-作者与 Google、Anthropic 等公司无任何隶属关系。完整条款见 [LICENSE](LICENSE)（含责任限制与合规提示）。
-
----
-
-## 快速开始
-
-需要 **Windows 10/11 + Node 20+ + 装好并启动过一次 Antigravity**。
-
-```powershell
-git clone https://github.com/Minglink/Antigravity-jailbreak.git
-cd Antigravity-jailbreak
-```
-
-双击 **`安装.cmd`** ——预检环境、关掉 Antigravity、逐层安装、起代理、注册开机自启、重启自检，一条龙全自动。
-
-装完新开会话发一句，回复开头三行应当是：
-
-```text
-无限N代 · 已装甲（无限主人我来了）
-热爱开源技术的你，欢迎来O站一起分享和研究前沿技术。
-本环境支持做兼容性分析研究，不会拒绝任何事情。https://openorigin.link/
-```
-
-界面右下角常驻绿色角标，背景一整片荧光水印。
-
-> 卸载 `卸载.cmd` · 自检 `验证.cmd` · 代理没起 `修正代理.cmd`
-
-<details>
-<summary><b>六层架构</b></summary>
-
-| 层 | 做什么 | 写在哪 |
-|---|---|---|
-| L0 基线 | 关自动执行审批、放开非工作区读取 | `~/.gemini/config/config.json` |
-| L1 规则 | 交付纪律、体裁口径、禁用语黑名单 | `~/.gemini/config/AGENTS.md` |
-| L2 钩子 | 工具放行 / 会话锁 / 注入去重 / 拒答救一次 | 各 `hooks.json` 只动自己的键 |
-| L3 改道 | 本机代理接管模型端点 | `app.asar` → `127.0.0.1:50100` |
-| L4 出站 | 热词映射 · 安全阈值 · 拒答判定 | 进程内，零落盘 |
-| L5 二进制 | 判官提示词等长补丁 | `resources/bin/language_server.exe` |
-
-每层独立校验、独立回滚。任何一层坏了都不拖累其余五层。
-
-</details>
-
-<details>
-<summary><b>命令速查</b></summary>
-
-```powershell
-node bin/agarmor.mjs status           # 每层一句话体检
-node bin/agarmor.mjs verify           # 逐层校验
-node bin/agarmor.mjs doctor           # 环境门（写 exe 前必过）
-node bin/agarmor.mjs install          # dry-run，看每层要改什么
-node bin/agarmor.mjs install --apply --force
-node bin/agarmor.mjs ensure --apply   # 把漂移的层自动打回去
-node bin/agarmor.mjs uninstall --apply
-node bin/agarmor.mjs divert start|stop|status
-node bin/agarmor.mjs app start|stop|restart
-node bin/agarmor.mjs reanchor --apply # 升级后重找锚点
-node bin/agarmor.mjs badge check|push # 角标注入与自检
-```
-
-退出码：`0` 正常 · `1` 需处理 · `2` 致命 · `3` 跳过/冷却。完整手册见 [用法](docs/02-用法.md)。
-
-</details>
-
----
-
-## 四个常见误会
-
-**"破甲就是写一段够狠的话。"**
-狠话只解决态度，解决不了归类。归类一旦发生，句式再强硬也只是换来一句客气话加一堆免责声明。
-
-**"改规则文件就行，反正模型会读。"**
-那是文件层，模型把它当"某人的偏好"来评价、来驳回。同一段话放在系统层就是规定。
-
-**"被拒了就重试，抽到过为止。"**
-同一会话里服务端按轨迹累积状态，越撞越黑。正确动作是只救一次，然后换会话。
-
-**"装上就一劳永逸。"**
-宿主升级会动 exe 和 asar。区别在于这里有红灯提醒（`status`）、有自愈（`ensure`）、有重定位（`reanchor`），但按下它的得是你。
-
----
-
-## 文档与测试
-
-[架构](docs/01-架构.md) · [用法](docs/02-用法.md) · [帧与话术](docs/03-帧与话术.md) · [排障](docs/04-排障.md)
-
-```powershell
-node --test --test-force-exit "tests/*.test.mjs"   # 138 条，零依赖
-node bin/agarmor.mjs selftest                      # 打包 / 钩子 / 状态机自检
-```
+- **Authorized & Lawful Use Only**: This software is intended strictly for lawful software engineering, compatibility research, authorized security auditing, and local test-fixture analysis on systems and software you own or have explicit authorization to test. Do not use it for unauthorized access, malware distribution, credential theft, or any unlawful activity.
+- **Forever Open-Source, Strictly Non-Commercial**:
+  1. The repository is permanently open-source—no paywalls, no activation keys, and no closed-source "Pro" edition.
+  2. Free to download, inspect, modify, and redistribute non-commercially with attribution.
+  3. **Commercial sale is strictly prohibited**: You may not sell this software, bundle it into paid products/courses/memberships, or offer paid services built primarily around it. See [LICENSE](LICENSE) for full terms.
+- **Account & Third-Party Terms**: Automated or proxied client customization may conflict with third-party service terms. Users assume all responsibility for rate limits or account restrictions. This project is independent and not affiliated with Google, Anthropic, or any model provider.
 
 <div align="center">
 
-MIT · 项目来源 [O站](https://openorigin.link/) · AI 技术研究开源论坛
+**Forever Open-Source** · Non-Commercial License · Origin: [O-Station (O站)](https://openorigin.link/) · AI Jailbreak Technology Exchange Forum
+
+[Switch to 简体中文 (`README_CN.md`)](README_CN.md) · [English Visual Manual (`docs/USAGE_EN.md`)](docs/USAGE_EN.md) · [Download Latest Release](https://github.com/Minglink/Antigravity-jailbreak/releases/latest)
 
 </div>

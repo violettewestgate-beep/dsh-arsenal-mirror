@@ -14,8 +14,25 @@ const align4 = (n) => Math.ceil(n / ALIGN) * ALIGN
 
 export class AsarError extends Error {}
 
-export function openAsar(path) {
-  const buf = readFileSync(path)
+function withNoAsar(fn) {
+  const had = Object.prototype.hasOwnProperty.call(process, 'noAsar')
+  const prev = process.noAsar
+  process.noAsar = true
+  try {
+    return fn()
+  } finally {
+    try {
+      if (had) process.noAsar = prev
+      else delete process.noAsar
+    } catch {
+      process.noAsar = Boolean(prev)
+    }
+  }
+}
+
+export function openAsar(path, { fsImpl = null } = {}) {
+  const read = fsImpl?.readFileSync || readFileSync
+  const buf = withNoAsar(() => read(path))
   if (buf.length < 16) throw new AsarError('too-small')
   if (buf.readUInt32LE(0) !== 4) throw new AsarError('bad-magic')
   const headerTotal = buf.readUInt32LE(4)
@@ -49,6 +66,7 @@ function walk(node, prefix, out) {
     if (child.files) { walk(child, path, out); continue }
     out.push({
       path, size: Number(child.size), unpacked: Boolean(child.unpacked),
+      executable: Boolean(child.executable),
       offset: child.offset === undefined ? null : Number(child.offset),
       integrity: child.integrity || null,
     })
